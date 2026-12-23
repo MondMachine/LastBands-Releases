@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "{game} — {studio}",
+    "description": "{game}, un hero shooter 5v5 gratis para Windows de {studio}."
+  },
+  "ui": {
+    "skip": "Saltar al contenido",
+    "nav_label": "Secciones",
+    "language_label": "Idioma",
+    "tagline": "Hero shooter 5v5",
+    "version": "v{version}",
+    "lead": "Doce monstruos, máquinas y mutantes bajo un cielo radiactivo. Elige tu campeón, rompe las paredes y gana la ronda.",
+    "cta": "Descargar gratis",
+    "release_notes": "Notas de la versión",
+    "github": "GitHub",
+    "release_meta": [
+      "Windows 10/11",
+      "64 bits",
+      "Gratis",
+      "Launcher que se actualiza solo"
+    ],
+    "credits_label": "Créditos",
+    "studio_label": "Un juego de",
+    "collab_label": "En colaboración con",
+    "portrait_alt": "Retrato de {name}",
+    "map_alt": "Arte de la pantalla de carga de {name}",
+    "soon": "Próximamente",
+    "filter_label": "Filtrar campeones por tipo",
+    "filter_all": "Todos",
+    "modes_label": "Modos de juego",
+    "played_on": "Se juega en",
+    "stats": {
+      "champions": "Campeones",
+      "maps": "Mapas",
+      "modes": "Modos"
+    },
+    "champion_stats": {
+      "health": "Vida",
+      "damage": "Daño",
+      "speed": "Velocidad",
+      "range": "Alcance"
+    },
+    "locked": "Elegido"
+  },
+  "sections": {
+    "new": {
+      "nav": "Novedades",
+      "eyebrow": "Parche {version}",
+      "title": "Todos los campeones, rehechos"
+    },
+    "champions": {
+      "nav": "Campeones",
+      "eyebrow": "Plantel",
+      "title": "Doce campeones"
+    },
+    "maps": {
+      "nav": "Mapas",
+      "eyebrow": "Arenas",
+      "title": "Mapas"
+    },
+    "modes": {
+      "nav": "Modos",
+      "eyebrow": "Jugar",
+      "title": "Modos"
+    }
+  },
+  "features": [
+    {
+      "title": "12 campeones rehechos",
+      "text": "Nuevos modelos, animaciones, retratos, sonidos y efectos para todo el plantel, cada uno con su propio cuerpo y habilidades."
+    },
+    {
+      "title": "Calidad Ultra",
+      "text": "Modelos Ultra opcionales: cuerpos subdivididos sobre sus esculturas, con texturas 4K horneadas en Blender."
+    },
+    {
+      "title": "Más opciones gráficas",
+      "text": "Escalado, TAA y MSAA 4x, filtrado anisotrópico, detalle de texturas y modelos, y un editor de mira estilo CS con códigos para compartir."
+    },
+    {
+      "title": "Consola de desarrollador",
+      "text": "Se abre con la tecla a la izquierda del 1: todos los ajustes, resolución, brillo, contraste y saturación desde la línea de comandos."
+    },
+    {
+      "title": "Pantallas de carga animadas",
+      "text": "Cada mapa carga detrás de su propia escena de cómic animada."
+    },
+    {
+      "title": "Online y ranked",
+      "text": "Crea un servidor local en UDP 7777, sube por seis rangos y elige tu skin antes de la partida."
+    }
+  ],
+  "content": {
+    "champions": {
+      "Eyesteel": {
+        "role": "Tirador trepamuros",
+        "description": "Ojo mecánico sobre patas-cuchilla. Trepa paredes, se balancea con telarañas y dispara desde lejos."
+      },
+      "Octoslash": {
+        "role": "Depredador de tentáculos",
+        "description": "Alienígena de tentáculos con espinas. Arrastra enemigos o salta sobre ellos, corta fuerte de cerca y estruja a todos a su alrededor."
+      },
+      "Tankor-RT20": {
+        "role": "Tanque",
+        "description": "Fortaleza andante. Se pliega en un tanque, protege a su equipo con escudos y quema todo lo que tiene delante."
+      },
+      "Magnimus": {
+        "role": "Titán de lava",
+        "description": "Titán de lava colosal. Lento y casi irrompible: puños ardientes, lava y esbirros de los que se alimenta."
+      },
+      "Ryzer": {
+        "role": "Tirador de energía",
+        "description": "Armadura blanca y dorada llena de energía. Su brazo derecho se vuelve un cañón, vuela con sus propulsores y envía hologramas por delante."
+      },
+      "Trasher": {
+        "role": "Hostigador venenoso",
+        "description": "Un trapo sonriente lleno de moscas tóxicas. Flota, envenena desde lejos y te echa su enjambre encima."
+      },
+      "Eccho": {
+        "role": "Reconocimiento con drones",
+        "description": "Soldado acorazado de reconocimiento con jetpack sónico. Paraliza desde lejos y deja que sus drones cacen."
+      },
+      "Firenight": {
+        "role": "Pistolero mutante",
+        "description": "Mutante ruso dentado. Cambia sus cañones gemelos por una escopeta, suelta esporas que ralentizan, vuela y se blinda."
+      },
+      "Dolliewoo": {
+        "role": "Luchadora / soporte",
+        "description": "Demonio de carne. Cura con cada puñetazo, maldice a quien mira, lanza su propio puño y se traga a todos a su alrededor."
+      },
+      "Obstricrops": {
+        "role": "Luchador venenoso",
+        "description": "Dos cazadores fusionados en un cuerpo. Sus garras envenenan, su embestida aturde y ciega a un enemigo; al morir, uno de los dos se levanta."
+      },
+      "Ronan": {
+        "role": "Duelista sangrante",
+        "description": "Cazarrecompensas medio esqueleto. Lanza dagas que desangran, se acerca con una eléctrica y entra en furia."
+      },
+      "MadamFreak": {
+        "role": "Maga",
+        "description": "Vieja bruja de un solo ojo en silla de ruedas. Maldice a quien mira, abre portales para su equipo, hipnotiza y levanta campos de púas."
+      }
+    },
+    "maps": {
+      "Alien Base": {
+        "name": "Base Alienígena",
+        "description": "Ruinas de una ciudad de lava bajo un organismo alienígena gigante: dos ríos de lava con puentes, edificios destripados y naves alienígenas flotando."
+      },
+      "Dead Mall": {
+        "name": "Centro Comercial Muerto",
+        "description": "Centro comercial en ruinas bajo un tragaluz roto: dos pisos de tiendas saqueadas, escaleras mecánicas, una fuente de agua verde y puertas de servicio de acero para derribar a tiros. Los bidones de gasolina explotan y el fuego corre por los regueros. Detrás, un estacionamiento derrumbado lleno de autos que explotan."
+      },
+      "Military Base": {
+        "name": "Base Militar",
+        "description": "Base en el desierto tras muros de hormigón: hangares con tanques, helipuerto y depósito de combustible. Debajo, un túnel con vehículos blindados, puertas blindadas y el centro de mando donde retienen a los supervivientes. El mapa de RESCATE."
+      },
+      "Training Grounds": {
+        "name": "Campo de Entrenamiento",
+        "description": "Patio pequeño amurallado. Pruebas rápidas."
+      },
+      "Reactor": {
+        "name": "Reactor",
+        "description": "Foso de un reactor nuclear abandonado: una vasija oxidada en el centro, paredes rompibles, barriles tóxicos, túneles y una sala de refrigeración bajo la vasija: rompe el suelo agrietado para bajar."
+      },
+      "Robot Factory": {
+        "name": "Fábrica de Robots",
+        "description": "Nave de montaje de robots muerta: robots colgando de las grúas, otros rotos oxidándose en el suelo, cintas transportadoras, pasarelas y túneles tras puertas de acero amarillas."
+      }
+    },
+    "modes": {
+      "Rescue": {
+        "name": "Rescate",
+        "description": "Los atacantes llevan a los supervivientes a la zona de extracción y los defensores los frenan. Por rondas, sin reaparición, gana el primero en llegar a 4. Se juega en Base Militar y en mapas de la comunidad con supervivientes y zona de extracción."
+      },
+      "Team Deathmatch": {
+        "name": "Team Deathmatch",
+        "description": "Gana el primer equipo en llegar a 20 eliminaciones."
+      },
+      "Core Capture": {
+        "name": "Captura del Núcleo"
+      },
+      "Elimination": {
+        "name": "Eliminación"
+      }
+    },
+    "types": {
+      "Dark": "Oscuro",
+      "Energy": "Energía",
+      "Fire": "Fuego",
+      "Ground": "Tierra",
+      "Metal": "Metal",
+      "Toxic": "Tóxico"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "game": "LAST BANDS",
+  "studio": "MondMachine",
+  "languages": [
+    {
+      "code": "en",
+      "label": "EN",
+      "name": "English"
+    },
+    {
+      "code": "es",
+      "label": "ES",
+      "name": "Español"
+    }
+  ],
+  "default_language": "en",
+  "storage_key": "lastbands-lang",
+  "release": {
+    "version": "0.2.0",
+    "download": "https://github.com/MondMachine/LastBands-Releases/releases/latest/download/LastBands_Setup.exe",
+    "notes": "https://github.com/MondMachine/LastBands-Releases/releases/latest"
+  },
+  "nav": [
+    "new",
+    "champions",
+    "maps",
+    "modes"
+  ],
+  "footer_links": [
+    {
+      "key": "release_notes",
+      "href": "https://github.com/MondMachine/LastBands-Releases/releases/latest"
+    },
+    {
+      "key": "github",
+      "href": "https://github.com/MondMachine"
+    }
+  ],
+  "brand": {
+    "studio_logo": "assets/brand/mondmachine.svg",
+    "collab_name": "L Studios",
+    "collab_logo": "assets/brand/lstudios.png"
+  },
+  "sync": {
+    "portrait_dir": "assets/ui/portraits",
+    "loading_art_dir": "Art/Pantallas de carga",
+    "loading_art_alias": {
+      "practice_yard": "Training"
+    },
+    "unavailable_descriptions": [
+      "Coming Soon."
+    ],
+    "expected_champions": 12,
+    "portrait_width": 512,
+    "map_width": 1280,
+    "webp_quality": 82,
+    "stats": {
+      "health": [
+        "hp"
+      ],
+      "damage": [
+        "physical_attack",
+        "magic_attack"
+      ],
+      "speed": [
+        "speed"
+      ],
+      "range": [
+        "range"
+      ]
+    }
+  },
+  "stat_max": 4,
+  "motion": {
+    "scramble_glyphs": "☢01#%&/\\<>*+=",
+    "scramble_ms": 900,
+    "lock_interval_ms": 2600
+  }
+}

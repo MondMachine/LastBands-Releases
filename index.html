@@ -1,104 +1,106 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FERROVEX — MondMachine</title>
-  <meta name="description" content="FERROVEX: hero shooter 5v5 de MondMachine. Descárgalo gratis para Windows.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <meta name="description" content="">
+  <meta name="theme-color" content="">
   <link rel="icon" href="assets/favicon.png">
+  <link rel="preload" href="data/site.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/game.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <!-- top bar -->
-  <header class="nav">
-    <a href="#top" class="brand"><span class="bar"></span>FERROVEX</a>
-    <nav>
-      <a href="#game" data-i18n="nav.game">El juego</a>
-      <a href="#heroes" data-i18n="nav.heroes">Héroes</a>
-      <a href="#modes" data-i18n="nav.modes">Modos</a>
-      <a href="#studio" data-i18n="nav.studio">Estudio</a>
-    </nav>
-    <div class="lang" role="group" aria-label="Language">
-      <button data-lang="es" class="active">ES</button>
-      <button data-lang="en">EN</button>
-    </div>
+  <a class="skip" href="#main" data-i18n="ui.skip"></a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" data-site="game"></a>
+    <nav data-i18n-label="ui.nav_label"><ul id="nav"></ul></nav>
+    <div class="lang" role="group" id="lang" data-i18n-label="ui.language_label"></div>
+    <a class="btn btn-small" data-site-href="release.download" data-i18n="ui.cta"></a>
   </header>
 
-  <!-- hero -->
-  <section id="top" class="hero">
-    <div class="hero-text">
-      <p class="kicker" data-i18n="hero.kicker">Hero shooter 5v5 · Windows</p>
-      <h1>FERROVEX</h1>
-      <p class="lead" data-i18n="hero.lead">Doce monstruos, máquinas y mutantes bajo un cielo radiactivo. Elige tu héroe, rompe las paredes y gana el reactor.</p>
-      <div class="cta">
-        <a class="btn-play" id="download" href="https://github.com/MondMachine/FERROVEX-Releases/releases/latest/download/FERROVEX_Setup.exe" data-i18n="hero.download">DESCARGAR GRATIS</a>
-        <span class="meta" data-i18n="hero.meta">Versión 0.1.9 · Windows 10/11 · 64-bit · ~1 GB · se actualiza solo</span>
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <ul class="hero-mosaic" id="hero-mosaic" aria-hidden="true"></ul>
+      <div class="hero-copy">
+        <ul class="chips reveal" id="hero-tags"></ul>
+        <h1 id="hero-title" class="hero-title"></h1>
+        <p class="lead reveal" data-i18n="ui.lead"></p>
+        <div class="cta reveal">
+          <a class="btn" data-site-href="release.download" data-i18n="ui.cta"></a>
+          <a class="link" data-site-href="release.notes" data-i18n="ui.release_notes"></a>
+        </div>
+        <ul class="meta reveal" id="release-meta"></ul>
+        <dl class="stats" id="stats"></dl>
       </div>
-    </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><ul id="ticker"></ul></div>
+
+    <section id="new" class="band" aria-labelledby="new-title">
+      <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.new.eyebrow"></p><h2 id="new-title" data-i18n="sections.new.title"></h2></header>
+      <ul class="cells" id="features"></ul>
+    </section>
+
+    <section id="champions" class="band" aria-labelledby="champions-title">
+      <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.champions.eyebrow"></p><h2 id="champions-title" data-i18n="sections.champions.title"></h2></header>
+      <div class="filters reveal" role="group" id="type-filters" data-i18n-label="ui.filter_label"></div>
+      <ul class="roster" id="roster" aria-live="polite"></ul>
+    </section>
+
+    <section id="maps" class="band" aria-labelledby="maps-title">
+      <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.maps.eyebrow"></p><h2 id="maps-title" data-i18n="sections.maps.title"></h2></header>
+      <ul class="maps" id="map-list"></ul>
+    </section>
+
+    <section id="modes" class="band" aria-labelledby="modes-title">
+      <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.modes.eyebrow"></p><h2 id="modes-title" data-i18n="sections.modes.title"></h2></header>
+      <div class="tabs reveal" role="tablist" id="mode-tabs" data-i18n-label="ui.modes_label"></div>
+      <div class="mode-panel" role="tabpanel" id="mode-panel" tabindex="0"></div>
+    </section>
+  </main>
+
+  <section class="credits" data-i18n-label="ui.credits_label">
+    <figure class="credit reveal">
+      <figcaption data-i18n="ui.studio_label"></figcaption>
+      <img id="studio-logo" width="440" height="380" loading="lazy" alt="">
+    </figure>
+    <figure class="credit reveal">
+      <figcaption data-i18n="ui.collab_label"></figcaption>
+      <img id="collab-logo" width="310" height="375" loading="lazy" alt="">
+    </figure>
   </section>
 
-  <!-- about the game -->
-  <section id="game" class="section">
-    <h2 data-i18n="game.title">El juego</h2>
-    <div class="cards">
-      <article class="card">
-        <h3 data-i18n="game.c1t">Partidas 5v5</h3>
-        <p data-i18n="game.c1">Dos equipos de cinco. Juega online con amigos por IP o practica contra bots.</p>
-      </article>
-      <article class="card">
-        <h3 data-i18n="game.c2t">Mapa destructible</h3>
-        <p data-i18n="game.c2">Las paredes y objetos se rompen: abre tu propio camino o deja al enemigo sin cobertura.</p>
-      </article>
-      <article class="card">
-        <h3 data-i18n="game.c3t">Draft y chat de voz</h3>
-        <p data-i18n="game.c3">Elige héroe por turnos antes de la partida y habla con tu equipo pulsando V.</p>
-      </article>
-      <article class="card">
-        <h3 data-i18n="game.c4t">Launcher con actualizaciones</h3>
-        <p data-i18n="game.c4">Instálalo una vez; el launcher descarga cada parche nuevo automáticamente.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- heroes (filled by script.js) -->
-  <section id="heroes" class="section">
-    <h2 data-i18n="heroes.title">Héroes</h2>
-    <p class="sub" data-i18n="heroes.sub">Doce personajes con habilidades y pasivas únicas.</p>
-    <div class="filters" id="roleFilters"></div>
-    <div class="heroes" id="heroGrid"></div>
-  </section>
-
-  <!-- game modes -->
-  <section id="modes" class="section">
-    <h2 data-i18n="modes.title">Modalidades</h2>
-    <div class="modes" role="tablist" id="modeTabs">
-      <button role="tab" data-mode="tdm" class="active" data-i18n="modes.tdm">Team Deathmatch</button>
-      <button role="tab" data-mode="rescue" data-i18n="modes.rescue">Rescate</button>
-      <button role="tab" data-mode="online" data-i18n="modes.online">Online</button>
-      <button role="tab" data-mode="bots" data-i18n="modes.bots">Contra bots</button>
-    </div>
-    <div class="mode-panel" id="modePanel"></div>
-  </section>
-
-  <!-- studio -->
-  <section id="studio" class="section studio">
-    <div>
-      <h2 data-i18n="studio.title">MondMachine</h2>
-      <p data-i18n="studio.p1">MondMachine es un estudio independiente de videojuegos. Hacemos juegos de acción multijugador con personajes raros, mundos oscuros y mucha destrucción.</p>
-      <p data-i18n="studio.p2">FERROVEX es nuestro primer juego. Está en desarrollo activo: cada versión nueva llega a tu PC a través del launcher.</p>
-    </div>
-    <ul class="facts">
-      <li><strong>2026</strong><span data-i18n="studio.f1">Fundado</span></li>
-      <li><strong>Godot 4</strong><span data-i18n="studio.f2">Motor</span></li>
-      <li><strong>12</strong><span data-i18n="studio.f3">Héroes</span></li>
-    </ul>
-  </section>
-
-  <footer class="foot">
-    <span>© <span id="year"></span> MondMachine</span>
-    <a href="https://github.com/MondMachine" data-i18n="foot.github">GitHub</a>
+  <footer class="footer">
+    <p id="copyright"></p>
+    <ul id="footer-links"></ul>
   </footer>
 
-  <script src="script.js"></script>
+  <template id="tpl-feature"><li class="cell wipe"><span class="cell-index"></span><h3></h3><p></p></li></template>
+  <template id="tpl-champion">
+    <li class="champion wipe">
+      <article>
+        <div class="champion-media"><img loading="lazy" decoding="async" width="512" height="512" alt=""><span class="reticle" aria-hidden="true"></span></div>
+        <div class="champion-body">
+          <h3></h3>
+          <p class="role"></p>
+          <p class="desc"></p>
+          <dl class="bars"></dl>
+          <ul class="tags"></ul>
+        </div>
+      </article>
+    </li>
+  </template>
+  <template id="tpl-map">
+    <li class="map wipe">
+      <figure>
+        <div class="map-media"><img loading="lazy" decoding="async" alt=""></div>
+        <figcaption><h3></h3><ul class="tags tags-accent"></ul><p></p></figcaption>
+      </figure>
+    </li>
+  </template>
 </body>
 </html>

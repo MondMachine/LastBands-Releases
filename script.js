@@ -1,149 +1,367 @@
-// FERROVEX landing: ES / EN texts, hero grid with role filter, game-mode tabs.
+const load = (path) => fetch(path, { cache: "no-cache" }).then((response) => {
+  if (!response.ok) throw new Error(`${path}: ${response.status}`);
+  return response.json();
+});
 
-const HEROES = [
-  { id: "eyesteel",    name: "Eyesteel",     role: "hunter",   es: "Ojo mecánico sobre cuatro patas-cuchilla. Apuñala de cerca y dispara un rayo ocular a distancia.", en: "Mechanical eye on four blade legs. Stabs up close, fires an eye beam at range." },
-  { id: "octoslash",   name: "Octoslash",    role: "assassin", es: "Criatura de tentáculos con bozal. Cuchilla de cerca y un tentáculo que se estira hacia donde apunta.", en: "Muzzled tentacle creature. Blade up close, a tentacle that stretches toward where it aims." },
-  { id: "tankor",      name: "Tankor-RT20",  role: "tank",     es: "Robot pesado. Cada tercer disparo pega más fuerte y puede aturdir.", en: "Heavy robot. Every 3rd shot hits harder and may stun." },
-  { id: "magnimus",    name: "Magnimus",     role: "mage",     es: "Gólem de lava. Sin armas: avanza arrastrándose y aplasta con puños ardientes.", en: "Lava golem. No guns: drags himself forward and smashes with burning fists." },
-  { id: "ryzer",       name: "Ryzer",        role: "marksman", es: "Armadura blanca y dorada, la última esperanza de la humanidad. Su mano es un cañón de plasma.", en: "White and gold armor, the last hope of humanity. Its hand is a plasma cannon." },
-  { id: "trasher",     name: "Trasher",      role: "control",  es: "Bolsa de basura llena de moscas. Deja charcos, vomita y ciega.", en: "Trash bag full of flies. Leaves puddles, vomits and blinds." },
-  { id: "eccho",       name: "Eccho",        role: "scout",    es: "Mech blanco con energía verde. Súper oído, dron espía, rayo paralizante y vuelo.", en: "White mech with green energy. Super hearing, spy drone, paralyzing ray and flight." },
-  { id: "firenight",   name: "Firenight",    role: "marksman", es: "Pistolero rojo. Disparos venenosos, cambia de arma, vuela 10 s y tiene visión nocturna.", en: "Red gunslinger. Poison shots, swaps guns, flies for 10 s and has night vision." },
-  { id: "dolliewoo",   name: "Dolliewoo",    role: "support",  es: "Demonio de carne. Puñetazos que queman y curan; traga enemigos y sobrevive a su primera muerte.", en: "Flesh demon. Burning, healing punches; swallows enemies and survives its first death." },
-  { id: "obstricrops", name: "Obstricrops",  role: "bruiser",  es: "Dos criaturas fusionadas. Brazos venenosos; al morir se divide en una de sus mitades.", en: "Two fused creatures. Poisonous arms; on death it splits into one of its halves." },
-  { id: "ronan",       name: "Ronan",        role: "assassin", es: "Esqueleto con cañones gemelos y una daga de energía. Vuela, embiste y entra en furia.", en: "Skeleton with twin cannons and an energy dagger. Flies, dashes and goes berserk." },
-  { id: "madamfreak",  name: "MadamFreak",   role: "mage",     es: "Muñeca en silla de ruedas. Disparos mágicos que suben el DPS, portales y ejecuciones.", en: "Doll in a wheelchair. Magic shots that ramp up DPS, portals and executions." },
-];
+const pick = (data, path) => path.split(".").reduce((value, key) => value?.[key], data);
 
-const ROLES = {
-  all:      { es: "Todos",      en: "All" },
-  tank:     { es: "Tanque",     en: "Tank" },
-  assassin: { es: "Asesino",    en: "Assassin" },
-  marksman: { es: "Tirador",    en: "Marksman" },
-  mage:     { es: "Mago",       en: "Mage" },
-  support:  { es: "Soporte",    en: "Support" },
-  bruiser:  { es: "Luchador",   en: "Bruiser" },
-  control:  { es: "Control",    en: "Controller" },
-  scout:    { es: "Explorador", en: "Scout" },
-  hunter:   { es: "Cazador",    en: "Hunter" },
+const format = (text, values) => String(text ?? "").replace(/\{(\w+)\}/g, (match, key) => values[key] ?? match);
+
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+const element = (tag, text, className) => {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
 };
 
-const MODES = {
-  tdm: {
-    es: { t: "Team Deathmatch", d: "Dos equipos de cinco. El primero en llegar al límite de bajas gana.", l: ["Reaparición por oleadas", "Paredes destructibles", "Tabla de estadísticas con Tab"] },
-    en: { t: "Team Deathmatch", d: "Two teams of five. First to the kill target wins.", l: ["Wave respawns", "Destructible walls", "Stats board on Tab"] },
-  },
-  rescue: {
-    es: { t: "Rescate", d: "En la BASE MILITAR, los atacantes entran a rescatar a los supervivientes y llevarlos al helipuerto; los defensores los retienen bajo tierra.", l: ["Rondas 5v5", "Puertas con botón y ductos de ventilación", "No dispares a los supervivientes"] },
-    en: { t: "Rescue", d: "On the MILITARY BASE, the attackers break in to lead the survivors out to the helipad; the defenders hold them underground.", l: ["5v5 rounds", "Button doors and crawl ducts", "Don't shoot the survivors"] },
-  },
-  online: {
-    es: { t: "Online", d: "Crea tu propio servidor local en el puerto UDP 7777: tus amigos entran con tu IP (misma red, VPN o con el puerto abierto en tu router).", l: ["Sala con equipos, campeones y skins", "Partidas ranked por rangos", "Chat de texto y de voz (V)"] },
-    en: { t: "Online", d: "Host your own local server on UDP port 7777: friends join with your IP (same network, a VPN, or with the port open on your router).", l: ["Lobby with teams, champions and skins", "Ranked matches with tiers", "Text and voice chat (V)"] },
-  },
-  bots: {
-    es: { t: "Contra bots", d: "Practica sin conexión contra nueve bots y aprende cada héroe.", l: ["Sin internet", "Todos los héroes disponibles", "Ideal para probar habilidades"] },
-    en: { t: "Versus bots", d: "Practice offline against nine bots and learn every hero.", l: ["No internet needed", "Every hero available", "Great for trying abilities"] },
-  },
+const link = (href, text) => {
+  const anchor = element("a", text);
+  anchor.href = href;
+  return anchor;
 };
 
-const TEXT = {
-  es: {
-    "nav.game": "El juego", "nav.heroes": "Héroes", "nav.modes": "Modos", "nav.studio": "Estudio",
-    "hero.kicker": "Hero shooter 5v5 · Windows",
-    "hero.lead": "Doce monstruos, máquinas y mutantes bajo un cielo radiactivo. Elige tu héroe, rompe las paredes y gana el reactor.",
-    "hero.download": "DESCARGAR GRATIS",
-    "hero.meta": "Versión 0.1.9 · Windows 10/11 · 64-bit · ~1 GB · se actualiza solo",
-    "game.title": "El juego",
-    "game.c1t": "Partidas 5v5", "game.c1": "Dos equipos de cinco. Juega con amigos en tu propio servidor o practica contra bots.",
-    "game.c2t": "Mapa destructible", "game.c2": "Las paredes y objetos se rompen: abre tu propio camino o deja al enemigo sin cobertura.",
-    "game.c3t": "Draft y chat de voz", "game.c3": "Elige héroe por turnos antes de la partida y habla con tu equipo pulsando V.",
-    "game.c4t": "Launcher con actualizaciones", "game.c4": "Instálalo una vez; el launcher descarga cada parche nuevo automáticamente.",
-    "heroes.title": "Héroes", "heroes.sub": "Doce personajes con habilidades y pasivas únicas.",
-    "modes.title": "Modalidades", "modes.tdm": "Team Deathmatch", "modes.rescue": "Rescate", "modes.online": "Online", "modes.bots": "Contra bots",
-    "studio.title": "MondMachine",
-    "studio.p1": "MondMachine es un estudio independiente de videojuegos. Hacemos juegos de acción multijugador con personajes raros, mundos oscuros y mucha destrucción.",
-    "studio.p2": "FERROVEX es nuestro primer juego. Está en desarrollo activo: cada versión nueva llega a tu PC a través del launcher.",
-    "studio.f1": "Fundado", "studio.f2": "Motor", "studio.f3": "Héroes",
-    "foot.github": "GitHub",
-  },
-  en: {
-    "nav.game": "The game", "nav.heroes": "Heroes", "nav.modes": "Modes", "nav.studio": "Studio",
-    "hero.kicker": "5v5 hero shooter · Windows",
-    "hero.lead": "Twelve monsters, machines and mutants under a radioactive sky. Pick your hero, break the walls and win the reactor.",
-    "hero.download": "DOWNLOAD FREE",
-    "hero.meta": "Version 0.1.9 · Windows 10/11 · 64-bit · ~1 GB · updates itself",
-    "game.title": "The game",
-    "game.c1t": "5v5 matches", "game.c1": "Two teams of five. Play with friends on your own server or practice against bots.",
-    "game.c2t": "Destructible map", "game.c2": "Walls and props break: carve your own path or strip the enemy of cover.",
-    "game.c3t": "Draft and voice chat", "game.c3": "Pick heroes in turns before the match and talk to your team by holding V.",
-    "game.c4t": "Self-updating launcher", "game.c4": "Install once; the launcher downloads every new patch automatically.",
-    "heroes.title": "Heroes", "heroes.sub": "Twelve characters with unique abilities and passives.",
-    "modes.title": "Game modes", "modes.tdm": "Team Deathmatch", "modes.rescue": "Rescue", "modes.online": "Online", "modes.bots": "Versus bots",
-    "studio.title": "MondMachine",
-    "studio.p1": "MondMachine is an independent game studio. We make multiplayer action games with strange characters, dark worlds and lots of destruction.",
-    "studio.p2": "FERROVEX is our first game. It is in active development: every new version reaches your PC through the launcher.",
-    "studio.f1": "Founded", "studio.f2": "Engine", "studio.f3": "Heroes",
-    "foot.github": "GitHub",
-  },
+const listItems = (list, values) => list.replaceChildren(...values.map((value) => element("li", value)));
+
+const fill = (templateId, target, items, render) => {
+  const template = document.getElementById(templateId);
+  target.replaceChildren(...items.map((item, index) => {
+    const node = template.content.firstElementChild.cloneNode(true);
+    node.style.setProperty("--index", index);
+    render(node, item, index);
+    return node;
+  }));
 };
 
-let lang = localStorage.getItem("ferrovex-lang") || (navigator.language.startsWith("es") ? "es" : "en");
-let role = "all";
-let mode = "tdm";
+const countUp = (node) => {
+  const target = Number(node.dataset.count);
+  if (reducedMotion.matches) {
+    node.textContent = target;
+    return;
+  }
+  const duration = 1200;
+  const startTime = performance.now();
+  const step = (now) => {
+    const progress = Math.min((now - startTime) / duration, 1);
+    node.textContent = Math.round(target * (1 - (1 - progress) ** 3));
+    if (progress < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
 
-function renderHeroes() {
-  const grid = document.getElementById("heroGrid");
-  grid.innerHTML = "";
-  HEROES.filter(h => role === "all" || h.role === role).forEach(h => {
-    const card = document.createElement("article");
-    card.className = "hero-card";
-    card.innerHTML = `
-      <img src="assets/heroes/${h.id}.jpg" alt="${h.name}" loading="lazy">
-      <div class="info">
-        <h4>${h.name}</h4>
-        <span class="role">${ROLES[h.role][lang]}</span>
-        <p>${h[lang]}</p>
-      </div>`;
-    grid.appendChild(card);
+const revealObserver = "IntersectionObserver" in window
+  ? new IntersectionObserver((entries, observer) => {
+    entries.filter((entry) => entry.isIntersecting).forEach((entry) => {
+      entry.target.classList.add("is-visible");
+      entry.target.querySelectorAll("[data-count]").forEach(countUp);
+      observer.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" })
+  : null;
+
+const observeReveals = () => document.querySelectorAll(".reveal:not(.is-visible), .wipe:not(.is-visible)").forEach((node) => {
+  if (revealObserver) revealObserver.observe(node);
+  else node.classList.add("is-visible");
+});
+
+const trackProgress = () => {
+  const bar = document.getElementById("progress");
+  let queued = false;
+  const update = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.setProperty("--progress", max > 0 ? window.scrollY / max : 0);
+    queued = false;
+  };
+  window.addEventListener("scroll", () => {
+    if (!queued) requestAnimationFrame(update);
+    queued = true;
+  }, { passive: true });
+  update();
+};
+
+const pickLanguage = (site) => {
+  const codes = site.languages.map((language) => language.code);
+  const stored = localStorage.getItem(site.storage_key);
+  const browser = navigator.languages.map((code) => code.slice(0, 2)).find((code) => codes.includes(code));
+  return [stored, browser].find((code) => codes.includes(code)) ?? site.default_language;
+};
+
+const renderTitle = (site) => {
+  const title = document.getElementById("hero-title");
+  const glyphs = [...site.motion.scramble_glyphs];
+  const letters = [...site.game];
+  title.setAttribute("aria-label", site.game);
+  const spans = letters.map((letter, index) => {
+    const span = element("span", letter, letter.trim() ? "letter" : "space");
+    span.setAttribute("aria-hidden", "true");
+    span.style.setProperty("--index", index);
+    return span;
   });
-}
+  title.replaceChildren(...spans);
+  if (reducedMotion.matches) return;
+  const startTime = performance.now();
+  const settleAt = (index) => site.motion.scramble_ms * (0.35 + (0.65 * index) / letters.length);
+  const step = (now) => {
+    const elapsed = now - startTime;
+    let pending = false;
+    spans.forEach((span, index) => {
+      if (!letters[index].trim()) return;
+      const settled = elapsed >= settleAt(index);
+      span.textContent = settled ? letters[index] : glyphs[Math.floor(Math.random() * glyphs.length)];
+      span.classList.toggle("is-scrambling", !settled);
+      pending ||= !settled;
+    });
+    if (pending) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
 
-function renderFilters() {
-  const box = document.getElementById("roleFilters");
-  box.innerHTML = "";
-  const used = ["all", ...new Set(HEROES.map(h => h.role))];
-  used.forEach(r => {
-    const b = document.createElement("button");
-    b.textContent = ROLES[r][lang];
-    b.className = r === role ? "active" : "";
-    b.onclick = () => { role = r; renderFilters(); renderHeroes(); };
-    box.appendChild(b);
+const startLockLoop = (site, game, label) => {
+  const tiles = [...document.querySelectorAll("#hero-mosaic li")];
+  const hero = document.getElementById("top");
+  let visible = true;
+  let previous = -1;
+  const badge = element("span", undefined, "lock-badge");
+  const tick = () => {
+    if (!visible || document.hidden) return;
+    const open = tiles.map((tile, index) => index).filter((index) => index !== previous && tiles[index].getBoundingClientRect().left >= window.innerWidth / 2);
+    const pool = open.length ? open : tiles.map((tile, index) => index).filter((index) => index !== previous);
+    const next = pool[Math.floor(Math.random() * pool.length)];
+    tiles[previous]?.classList.remove("is-locked");
+    previous = next;
+    badge.replaceChildren(element("span", label()), element("strong", game.champions[next].name));
+    tiles[next].append(badge);
+    tiles[next].classList.add("is-locked");
+  };
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }).observe(hero);
+  }
+  if (!reducedMotion.matches) setInterval(tick, site.motion.lock_interval_ms);
+  tick();
+};
+
+const renderStatic = (site, game) => {
+  document.querySelectorAll("[data-site]").forEach((node) => { node.textContent = pick(site, node.dataset.site); });
+  document.querySelectorAll("[data-site-href]").forEach((node) => { node.href = pick(site, node.dataset.siteHref); });
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue("--color-bg").trim();
+  document.getElementById("studio-logo").src = site.brand.studio_logo;
+  document.getElementById("studio-logo").alt = site.studio;
+  document.getElementById("collab-logo").src = site.brand.collab_logo;
+  document.getElementById("collab-logo").alt = site.brand.collab_name;
+  document.getElementById("copyright").textContent = `© ${new Date().getFullYear()} ${site.studio}`;
+  renderTitle(site);
+  document.getElementById("hero-mosaic").replaceChildren(...game.champions.map((champion, index) => {
+    const item = element("li");
+    item.style.setProperty("--index", index);
+    const image = element("img");
+    image.src = champion.portrait;
+    image.alt = "";
+    item.append(image);
+    return item;
+  }));
+  const names = game.champions.map((champion) => champion.name);
+  document.getElementById("ticker").replaceChildren(...[...names, ...names].map((name) => element("li", name)));
+};
+
+const createState = (site) => ({ type: null, mode: null, statMax: site.stat_max, strings: null });
+
+const renderBars = (list, stats, labels, max) => list.replaceChildren(...Object.entries(stats).flatMap(([key, value]) => {
+  const meter = element("dd");
+  meter.style.setProperty("--segments", max);
+  meter.setAttribute("role", "meter");
+  meter.setAttribute("aria-valuemin", "0");
+  meter.setAttribute("aria-valuemax", String(max));
+  meter.setAttribute("aria-valuenow", String(value));
+  meter.setAttribute("aria-label", labels[key]);
+  meter.append(...Array.from({ length: max }, (_, index) => {
+    const segment = element("span");
+    segment.style.setProperty("--segment", index);
+    segment.classList.toggle("is-on", index < Math.round(value));
+    return segment;
+  }));
+  return [element("dt", labels[key]), meter];
+}));
+
+const renderRoster = (game, strings, state) => {
+  const content = strings.content;
+  const shown = game.champions.filter((champion) => !state.type || champion.types.includes(state.type));
+  fill("tpl-champion", document.getElementById("roster"), shown, (node, champion) => {
+    const local = { ...champion, ...content.champions[champion.name] };
+    const image = node.querySelector("img");
+    image.src = champion.portrait;
+    image.alt = format(strings.ui.portrait_alt, { name: champion.name });
+    node.querySelector("h3").textContent = champion.name;
+    node.querySelector(".role").textContent = local.role;
+    node.querySelector(".desc").textContent = local.description;
+    listItems(node.querySelector(".tags"), champion.abilities);
+    renderBars(node.querySelector(".bars"), champion.stats, strings.ui.champion_stats, state.statMax);
   });
-}
-
-function renderMode() {
-  const m = MODES[mode][lang];
-  document.getElementById("modePanel").innerHTML =
-    `<h3>${m.t}</h3><p>${m.d}</p><ul>${m.l.map(x => `<li>${x}</li>`).join("")}</ul>`;
-  document.querySelectorAll("#modeTabs button").forEach(b => b.classList.toggle("active", b.dataset.mode === mode));
-}
-
-function setLang(l) {
-  lang = l;
-  localStorage.setItem("ferrovex-lang", l);
-  document.documentElement.lang = l;
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const t = TEXT[l][el.dataset.i18n];
-    if (t) el.textContent = t;
+  document.querySelectorAll("#type-filters button").forEach((button) => {
+    button.setAttribute("aria-pressed", String((button.dataset.type || null) === state.type));
   });
-  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("active", b.dataset.lang === l));
-  renderFilters();
-  renderHeroes();
-  renderMode();
-}
+  observeReveals();
+};
 
-document.querySelectorAll(".lang button").forEach(b => b.onclick = () => setLang(b.dataset.lang));
-document.querySelectorAll("#modeTabs button").forEach(b => b.onclick = () => { mode = b.dataset.mode; renderMode(); });
-document.getElementById("year").textContent = new Date().getFullYear();
-setLang(lang);
+const renderFilters = (game, strings, state) => {
+  const types = [...new Set(game.champions.flatMap((champion) => champion.types))].sort();
+  const options = [{ value: "", label: strings.ui.filter_all }, ...types.map((type) => ({ value: type, label: strings.content.types[type] ?? type }))];
+  document.getElementById("type-filters").replaceChildren(...options.map(({ value, label }) => {
+    const button = element("button", label);
+    button.type = "button";
+    button.dataset.type = value;
+    button.addEventListener("click", () => {
+      state.type = value || null;
+      renderRoster(game, strings, state);
+    });
+    return button;
+  }));
+  renderRoster(game, strings, state);
+};
+
+const renderModes = (game, strings, state) => {
+  const content = strings.content;
+  const tabs = document.getElementById("mode-tabs");
+  const panel = document.getElementById("mode-panel");
+  const localName = (name) => content.modes[name]?.name ?? name;
+  state.mode ??= game.modes[0].name;
+
+  const select = (name, focus) => {
+    state.mode = name;
+    const mode = game.modes.find((entry) => entry.name === name);
+    const local = { ...mode, ...content.modes[name] };
+    tabs.querySelectorAll("[role=tab]").forEach((tab) => {
+      const active = tab.dataset.mode === name;
+      tab.setAttribute("aria-selected", String(active));
+      tab.tabIndex = active ? 0 : -1;
+      if (active && focus) tab.focus();
+      if (active) panel.setAttribute("aria-labelledby", tab.id);
+    });
+    const maps = game.maps.filter((map) => map.modes.includes(name)).map((map) => content.maps[map.name]?.name ?? map.name);
+    const body = [element("h3", local.name), element("p", mode.available ? local.description : strings.ui.soon)];
+    if (mode.available && maps.length) {
+      const list = element("ul", undefined, "tags tags-accent");
+      listItems(list, maps);
+      body.push(element("p", strings.ui.played_on, "eyebrow"), list);
+    }
+    panel.classList.toggle("is-soon", !mode.available);
+    panel.replaceChildren(...body);
+    panel.classList.remove("is-switching");
+    void panel.offsetWidth;
+    panel.classList.add("is-switching");
+  };
+
+  tabs.replaceChildren(...game.modes.map((mode, index) => {
+    const tab = element("button", localName(mode.name));
+    tab.type = "button";
+    tab.id = `mode-tab-${index}`;
+    tab.setAttribute("role", "tab");
+    tab.setAttribute("aria-controls", "mode-panel");
+    tab.dataset.mode = mode.name;
+    tab.addEventListener("click", () => select(mode.name, false));
+    tab.addEventListener("keydown", (event) => {
+      const offset = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+      if (!offset) return;
+      event.preventDefault();
+      const next = game.modes[(index + offset + game.modes.length) % game.modes.length];
+      select(next.name, true);
+    });
+    return tab;
+  }));
+  select(state.mode, false);
+};
+
+const renderLanguage = (site, game, strings, code, state) => {
+  const values = { game: site.game, studio: site.studio, version: site.release.version };
+  const text = (path) => format(pick(strings, path), values);
+  const content = strings.content;
+
+  document.documentElement.lang = code;
+  document.title = text("meta.title");
+  document.querySelector('meta[name="description"]').content = text("meta.description");
+  document.querySelectorAll("[data-i18n]").forEach((node) => { node.textContent = text(node.dataset.i18n); });
+  document.querySelectorAll("[data-i18n-label]").forEach((node) => node.setAttribute("aria-label", text(node.dataset.i18nLabel)));
+
+  document.getElementById("nav").replaceChildren(...site.nav.map((target) => {
+    const item = element("li");
+    item.append(link(`#${target}`, text(`sections.${target}.nav`)));
+    return item;
+  }));
+  document.getElementById("footer-links").replaceChildren(...site.footer_links.map(({ key, href }) => {
+    const item = element("li");
+    item.append(link(href, text(`ui.${key}`)));
+    return item;
+  }));
+  listItems(document.getElementById("hero-tags"), [text("ui.tagline"), text("ui.version")]);
+  listItems(document.getElementById("release-meta"), strings.ui.release_meta);
+
+  const counts = { champions: game.champions.length, maps: game.maps.length, modes: game.modes.filter((mode) => mode.available).length };
+  document.getElementById("stats").replaceChildren(...Object.entries(counts).map(([key, count], index) => {
+    const group = element("div", undefined, "stat reveal");
+    group.style.setProperty("--index", index);
+    const value = element("dd", "0");
+    value.dataset.count = count;
+    group.append(element("dt", strings.ui.stats[key]), value);
+    return group;
+  }));
+
+  document.querySelectorAll("#lang button").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.lang === code));
+  });
+
+  fill("tpl-feature", document.getElementById("features"), strings.features, (node, feature, index) => {
+    node.querySelector(".cell-index").textContent = String(index + 1).padStart(2, "0");
+    node.querySelector("h3").textContent = feature.title;
+    node.querySelector("p").textContent = feature.text;
+  });
+
+  renderFilters(game, strings, state);
+
+  fill("tpl-map", document.getElementById("map-list"), game.maps, (node, map) => {
+    const local = { ...map, ...content.maps[map.name] };
+    const image = node.querySelector("img");
+    image.src = map.image;
+    image.alt = format(strings.ui.map_alt, { name: local.name });
+    node.querySelector("h3").textContent = local.name;
+    listItems(node.querySelector(".tags"), map.modes.map((name) => content.modes[name]?.name ?? name));
+    node.querySelector("figcaption p").textContent = local.description;
+  });
+
+  renderModes(game, strings, state);
+  observeReveals();
+};
+
+const start = async () => {
+  const [site, game] = await Promise.all([load("data/site.json"), load("data/game.json")]);
+  const state = createState(site);
+  const cache = new Map();
+  const strings = (code) => {
+    if (!cache.has(code)) cache.set(code, load(`data/i18n/${code}.json`));
+    return cache.get(code);
+  };
+  const apply = async (code) => {
+    state.strings = await strings(code);
+    renderLanguage(site, game, state.strings, code, state);
+    localStorage.setItem(site.storage_key, code);
+  };
+
+  renderStatic(site, game);
+  trackProgress();
+  document.getElementById("lang").replaceChildren(...site.languages.map((language) => {
+    const button = element("button", language.label);
+    button.type = "button";
+    button.dataset.lang = language.code;
+    button.lang = language.code;
+    button.setAttribute("aria-label", language.name);
+    button.addEventListener("click", () => apply(language.code));
+    return button;
+  }));
+  await apply(pickLanguage(site));
+  startLockLoop(site, game, () => state.strings.ui.locked);
+  document.body.classList.add("is-ready");
+};
+
+start().catch((error) => {
+  document.body.dataset.error = "true";
+  console.error(error);
+});

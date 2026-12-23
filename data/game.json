@@ -1,0 +1,345 @@
+{
+  "champions": [
+    {
+      "name": "Eyesteel",
+      "role": "Wall-climbing marksman",
+      "description": "Mechanical eye on blade legs. Climbs walls, swings on webs and shoots from afar.",
+      "bio": "A surveillance drone from the old reactor that grew a will of its own. It never blinks, and it never forgets a face.",
+      "types": [
+        "Metal",
+        "Energy"
+      ],
+      "abilities": [
+        "Mirror web",
+        "Web swing",
+        "Snare web",
+        "Web cage"
+      ],
+      "stats": {
+        "health": 1,
+        "damage": 3,
+        "speed": 3,
+        "range": 3
+      },
+      "portrait": "assets/champions/eyesteel.webp"
+    },
+    {
+      "name": "Octoslash",
+      "role": "Tentacle predator",
+      "description": "Alien of thorny tentacles. Drags enemies in or leaps onto them, slashes hard up close and squeezes everyone around.",
+      "bio": "He came to conquer and stayed for the fun. If he lets you live, it is only to see how you are going to die.",
+      "types": [
+        "Dark"
+      ],
+      "abilities": [
+        "Mind spike",
+        "Predator leap",
+        "Come here",
+        "Crushing embrace"
+      ],
+      "stats": {
+        "health": 2,
+        "damage": 4,
+        "speed": 2,
+        "range": 1
+      },
+      "portrait": "assets/champions/octoslash.webp"
+    },
+    {
+      "name": "Tankor-RT20",
+      "role": "Tank",
+      "description": "Walking fortress. Folds into a tank, shields its team and burns everything in front of it.",
+      "bio": "A decommissioned containment robot that still guards the reactor. Slow, stubborn and almost impossible to knock down.",
+      "types": [
+        "Metal",
+        "Energy"
+      ],
+      "abilities": [
+        "Tank form",
+        "Fire grenade",
+        "Team shield",
+        "Chest ray"
+      ],
+      "stats": {
+        "health": 3,
+        "damage": 3,
+        "speed": 0.5,
+        "range": 2
+      },
+      "portrait": "assets/champions/tankorrt20.webp"
+    },
+    {
+      "name": "Magnimus",
+      "role": "Lava titan",
+      "description": "Colossal lava titan. Slow and almost unbreakable: burning fists, lava and minions he feeds on.",
+      "bio": "The reactor core cooled into stone, and the stone woke up angry. Its children are small, loud and on fire.",
+      "types": [
+        "Fire",
+        "Ground"
+      ],
+      "abilities": [
+        "Lava minions",
+        "Lava vomit",
+        "Absorb minions",
+        "Eruption"
+      ],
+      "stats": {
+        "health": 3,
+        "damage": 4,
+        "speed": 0.5,
+        "range": 1
+      },
+      "portrait": "assets/champions/magnimus.webp"
+    },
+    {
+      "name": "Ryzer",
+      "role": "Energy marksman",
+      "description": "White and gold armor full of energy. His right arm turns into a cannon, he flies on his thrusters and sends holograms ahead.",
+      "bio": "The last soldier of a human strike team. The armor kept fighting long after the rest of the squad fell.",
+      "types": [
+        "Metal",
+        "Energy"
+      ],
+      "abilities": [
+        "Power ray",
+        "Holograms",
+        "Thrusters",
+        "Super speed"
+      ],
+      "stats": {
+        "health": 1,
+        "damage": 3,
+        "speed": 3,
+        "range": 3
+      },
+      "portrait": "assets/champions/ryzer.webp"
+    },
+    {
+      "name": "Trasher",
+      "role": "Poison skirmisher",
+      "description": "A grinning rag full of toxic flies. Floats, poisons from afar and sets its swarm on you.",
+      "bio": "A bag of reactor waste that the flies decided to live in. Nobody knows who is in charge: the bag or the swarm.",
+      "types": [
+        "Toxic"
+      ],
+      "abilities": [
+        "Carried by flies",
+        "Fly storm",
+        "Poison bomb",
+        "Hunting swarm"
+      ],
+      "stats": {
+        "health": 1,
+        "damage": 2,
+        "speed": 3,
+        "range": 3
+      },
+      "portrait": "assets/champions/trasher.webp"
+    },
+    {
+      "name": "Eccho",
+      "role": "Drone recon",
+      "description": "Armoured recon soldier on a sonic jetpack. Paralyzes from afar and lets his drones do the hunting.",
+      "bio": "A recon soldier who hears your footsteps through three walls, and sends a drone to say hello.",
+      "types": [
+        "Metal",
+        "Energy"
+      ],
+      "abilities": [
+        "Sonic jetpack",
+        "Paralyzing ray",
+        "Hunter drone",
+        "Piloted drone"
+      ],
+      "stats": {
+        "health": 2,
+        "damage": 3,
+        "speed": 3,
+        "range": 3
+      },
+      "portrait": "assets/champions/eccho.webp"
+    },
+    {
+      "name": "Firenight",
+      "role": "Mutant gunslinger",
+      "description": "Jagged Russian mutant. Swaps twin cannons for a shotgun, drops slowing spores, flies and armours up.",
+      "bio": "An 80s gun experiment the labs could not keep. He says little and does what he wants.",
+      "types": [
+        "Dark"
+      ],
+      "abilities": [
+        "Swap guns",
+        "Spike ring",
+        "Flight",
+        "Iron hide"
+      ],
+      "stats": {
+        "health": 2,
+        "damage": 2,
+        "speed": 2,
+        "range": 2
+      },
+      "portrait": "assets/champions/firenight.webp"
+    },
+    {
+      "name": "Dolliewoo",
+      "role": "Brawler / support",
+      "description": "Flesh demon. Heals with every punch, curses whoever she looks at, throws her own fist and swallows everyone around her.",
+      "bio": "A demon stitched together from what the reactor left behind. It limps, it bleeds, and it keeps everyone else alive.",
+      "types": [
+        "Dark"
+      ],
+      "abilities": [
+        "Explosive fist",
+        "Stun punch",
+        "Share life",
+        "Devour"
+      ],
+      "stats": {
+        "health": 2,
+        "damage": 3,
+        "speed": 2,
+        "range": 2
+      },
+      "portrait": "assets/champions/dolliewoo.webp"
+    },
+    {
+      "name": "Obstricrops",
+      "role": "Poison bruiser",
+      "description": "Two hunters fused in one body. His claws poison, his dash stuns and he blinds one enemy; when he dies, one of the two gets up.",
+      "bio": "Two hunters that fought so long they fused into one. When it falls apart, the halves keep crawling.",
+      "types": [
+        "Toxic"
+      ],
+      "abilities": [
+        "Stunning dash",
+        "Poison thorn",
+        "Blindness",
+        "Regenerate"
+      ],
+      "stats": {
+        "health": 3,
+        "damage": 4,
+        "speed": 3,
+        "range": 1
+      },
+      "portrait": "assets/champions/obstricrops.webp"
+    },
+    {
+      "name": "Ronan",
+      "role": "Bleeding duelist",
+      "description": "Half-skeleton bounty hunter. Throws daggers that bleed, closes in with an electric one and goes berserk.",
+      "bio": "They tried to turn him into one of their soldiers and got halfway. He hunts them for money now, and he would do it for free.",
+      "types": [
+        "Dark"
+      ],
+      "abilities": [
+        "Dash",
+        "Super jump",
+        "Electric dagger",
+        "Berserk mode"
+      ],
+      "stats": {
+        "health": 1,
+        "damage": 3,
+        "speed": 3,
+        "range": 2
+      },
+      "portrait": "assets/champions/ronan.webp"
+    },
+    {
+      "name": "MadamFreak",
+      "role": "Mage",
+      "description": "Old one-eyed witch in a wheelchair. Curses whoever she stares at, opens portals for her team, hypnotises and raises fields of spikes.",
+      "bio": "Her own team broke her and left her for dead. She came back sitting down, with one eye that never closes and a very long memory.",
+      "types": [
+        "Dark"
+      ],
+      "abilities": [
+        "Portal",
+        "Wheelchair turbo",
+        "Hypnosis",
+        "Field of spikes"
+      ],
+      "stats": {
+        "health": 1,
+        "damage": 4,
+        "speed": 3,
+        "range": 3
+      },
+      "portrait": "assets/champions/madamfreak.webp"
+    }
+  ],
+  "maps": [
+    {
+      "name": "Alien Base",
+      "description": "Lava city ruins under a giant alien organism: two lava rivers with bridges, gutted buildings, hovering alien ships.",
+      "modes": [
+        "Team Deathmatch"
+      ],
+      "image": "assets/maps/alien_base.webp"
+    },
+    {
+      "name": "Dead Mall",
+      "description": "Ruined shopping mall under a broken glass skylight: two floors of looted shops, escalators, a fountain of green water, blood on the floors and steel service doors to shoot down. Petrol cans blow up and set their spilled fuel alight, and the fire runs along the trails. Behind the service corridors, a collapsed parking garage full of wrecked cars that explode.",
+      "modes": [
+        "Team Deathmatch"
+      ],
+      "image": "assets/maps/mall.webp"
+    },
+    {
+      "name": "Military Base",
+      "description": "Desert base behind concrete blast walls: hangars with tanks, a helipad, a fuel depot. Below it a tunnel full of armoured vehicles, blast doors and the command centre where the survivors are held. The RESCUE map.",
+      "modes": [
+        "Rescue"
+      ],
+      "image": "assets/maps/military_base.webp"
+    },
+    {
+      "name": "Training Grounds",
+      "description": "Small walled yard. Quick tests.",
+      "modes": [
+        "Team Deathmatch"
+      ],
+      "image": "assets/maps/practice_yard.webp"
+    },
+    {
+      "name": "Reactor",
+      "description": "Abandoned nuclear reactor pit: a rusty vessel in the middle, breakable walls, toxic barrels, tunnels and a coolant hall under the vessel: break the cracked floor to drop in.",
+      "modes": [
+        "Team Deathmatch"
+      ],
+      "image": "assets/maps/reactor.webp"
+    },
+    {
+      "name": "Robot Factory",
+      "description": "Dead robot assembly hall: robots hanging from the cranes, broken ones rusting on the floor, conveyor lines, catwalks and tunnels behind yellow steel doors.",
+      "modes": [
+        "Team Deathmatch"
+      ],
+      "image": "assets/maps/robot_factory.webp"
+    }
+  ],
+  "modes": [
+    {
+      "name": "Rescue",
+      "description": "Attackers lead the survivors to the extraction zone, defenders stop them. Rounds, no respawns, first to 4. Plays on Military Base and on community maps that have survivors and an extraction zone.",
+      "available": true
+    },
+    {
+      "name": "Team Deathmatch",
+      "description": "First team to 20 eliminations wins.",
+      "available": true
+    },
+    {
+      "name": "Core Capture",
+      "description": "Coming Soon.",
+      "available": false
+    },
+    {
+      "name": "Elimination",
+      "description": "Coming Soon.",
+      "available": false
+    }
+  ]
+}
