@@ -65,6 +65,23 @@ const observeReveals = () => document.querySelectorAll(".reveal:not(.is-visible)
   else node.classList.add("is-visible");
 });
 
+const videoObserver = "IntersectionObserver" in window
+  ? new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {
+    if (isIntersecting && !reducedMotion.matches) target.play().catch(() => {});
+    else target.pause();
+  }), { threshold: 0.25 })
+  : null;
+
+const attachVideo = (video, source, poster) => {
+  if (!source) {
+    video.remove();
+    return;
+  }
+  video.poster = poster ?? "";
+  video.src = source;
+  videoObserver?.observe(video);
+};
+
 const trackProgress = () => {
   const bar = document.getElementById("progress");
   let queued = false;
@@ -145,6 +162,10 @@ const renderStatic = (site, game) => {
   document.querySelectorAll("[data-site]").forEach((node) => { node.textContent = pick(site, node.dataset.site); });
   document.querySelectorAll("[data-site-href]").forEach((node) => { node.href = pick(site, node.dataset.siteHref); });
   document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue("--color-bg").trim();
+  document.getElementById("brand-logo").src = site.brand.game_logo;
+  document.getElementById("studio-link").href = site.brand.studio_url;
+  document.getElementById("collab-link").href = site.brand.collab_url;
+  attachVideo(document.getElementById("editor-loading"), game.editor.loading.video, game.editor.loading.poster);
   document.getElementById("studio-logo").src = site.brand.studio_logo;
   document.getElementById("studio-logo").alt = site.studio;
   document.getElementById("collab-logo").src = site.brand.collab_logo;
@@ -325,6 +346,14 @@ const renderLanguage = (site, game, strings, code, state) => {
     node.querySelector("h3").textContent = local.name;
     listItems(node.querySelector(".tags"), map.modes.map((name) => content.modes[name]?.name ?? name));
     node.querySelector("figcaption p").textContent = local.description;
+    attachVideo(node.querySelector("video"), map.video, map.image);
+  });
+
+  listItems(document.getElementById("community-points"), strings.ui.community_points);
+  fill("tpl-shot", document.getElementById("editor-shots"), game.editor.screenshots, (node, shot, index) => {
+    const image = node.querySelector("img");
+    image.src = shot;
+    image.alt = format(strings.ui.editor_shot_alt, { name: index + 1 });
   });
 
   renderModes(game, strings, state);

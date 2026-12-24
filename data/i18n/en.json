@@ -1,99 +1,118 @@
 {
-  "meta": {
-    "title": "{game} — {studio}",
-    "description": "{game}, a free 5v5 hero shooter for Windows by {studio}."
-  },
-  "ui": {
-    "skip": "Skip to content",
-    "nav_label": "Sections",
-    "language_label": "Language",
-    "tagline": "5v5 hero shooter",
-    "version": "v{version}",
-    "lead": "Twelve monsters, machines and mutants under a radioactive sky. Draft your champion, break the walls and take the round.",
-    "cta": "Download free",
-    "release_notes": "Release notes",
-    "github": "GitHub",
-    "release_meta": [
-      "Windows 10/11",
-      "64-bit",
-      "Free",
-      "Auto-updating launcher"
-    ],
-    "credits_label": "Credits",
-    "studio_label": "A game by",
-    "collab_label": "In collaboration with",
-    "portrait_alt": "{name} portrait",
-    "map_alt": "{name} loading screen art",
-    "soon": "Coming soon",
-    "filter_label": "Filter champions by type",
-    "filter_all": "All",
-    "modes_label": "Game modes",
-    "played_on": "Played on",
-    "stats": {
-      "champions": "Champions",
-      "maps": "Maps",
-      "modes": "Modes"
-    },
-    "champion_stats": {
-      "health": "Health",
-      "damage": "Damage",
-      "speed": "Speed",
-      "range": "Range"
-    },
-    "locked": "Locked in"
-  },
-  "sections": {
-    "new": {
-      "nav": "What's new",
-      "eyebrow": "Patch {version}",
-      "title": "Every champion, rebuilt"
-    },
-    "champions": {
-      "nav": "Champions",
-      "eyebrow": "Roster",
-      "title": "Twelve champions"
-    },
-    "maps": {
-      "nav": "Maps",
-      "eyebrow": "Arenas",
-      "title": "Maps"
-    },
-    "modes": {
-      "nav": "Modes",
-      "eyebrow": "Play",
-      "title": "Modes"
-    }
-  },
-  "features": [
-    {
-      "title": "12 reworked champions",
-      "text": "New models, animations, portraits, sounds and effects for the whole roster, each with a body and kit of their own."
-    },
-    {
-      "title": "Ultra quality",
-      "text": "Optional Ultra champion models: subdivided bodies laid onto their sculpts, with 4K texture maps baked in Blender."
-    },
-    {
-      "title": "More graphics options",
-      "text": "Upscaling, TAA and MSAA 4x, anisotropic filtering, texture and model detail, plus a CS-style crosshair editor with share codes."
-    },
-    {
-      "title": "Developer console",
-      "text": "Open it with the key left of 1: every setting, resolution, brightness, contrast and saturation from the command line."
-    },
-    {
-      "title": "Animated loading screens",
-      "text": "Every map loads behind its own animated comic scene."
-    },
-    {
-      "title": "Online and ranked",
-      "text": "Host a local server on UDP 7777, climb six ranked tiers and pick your skin before the match."
-    }
+ "meta": {
+  "title": "{game} — {studio}",
+  "description": "{game}, a free 5v5 hero shooter for Windows by {studio}."
+ },
+ "ui": {
+  "skip": "Skip to content",
+  "nav_label": "Sections",
+  "language_label": "Language",
+  "tagline": "5v5 hero shooter",
+  "version": "v{version}",
+  "lead": "Twelve monsters, machines and mutants under a radioactive sky. Draft your champion, break the walls and take the round.",
+  "cta": "Download free",
+  "release_notes": "Release notes",
+  "github": "GitHub",
+  "release_meta": [
+   "Windows 10/11",
+   "64-bit",
+   "Free",
+   "Auto-updating launcher"
   ],
-  "content": {
-    "champions": {},
-    "maps": {},
-    "modes": {},
-    "types": {}
+  "credits_label": "Credits",
+  "studio_label": "A game by",
+  "collab_label": "In collaboration with",
+  "portrait_alt": "{name} portrait",
+  "map_alt": "{name} loading screen art",
+  "soon": "Coming soon",
+  "filter_label": "Filter champions by type",
+  "filter_all": "All",
+  "modes_label": "Game modes",
+  "played_on": "Played on",
+  "stats": {
+   "champions": "Champions",
+   "maps": "Maps",
+   "modes": "Modes"
+  },
+  "champion_stats": {
+   "health": "Health",
+   "damage": "Damage",
+   "speed": "Speed",
+   "range": "Range"
+  },
+  "locked": "Locked in",
+  "community_lead": "The map editor ships with the game. Block out walls and ramps, drop props and breakables, paint textures, place spawns and objectives, then test-play and publish your map for the community.",
+  "community_points": [
+   "Blocks, props, breakables and lights",
+   "Paint any surface with game textures",
+   "Pick the mode, sky and music",
+   "Test-play instantly, then publish"
+  ],
+  "editor_loading": "Editor loading screen",
+  "editor_shot_alt": "Map editor screenshot {name}",
+  "community_cta": "Get the editor",
+  "collab_text": "{game} is made together with L Studios.",
+  "collab_cta": "Visit L Studios",
+  "studio_cta": "About {studio}",
+  "studio_site": "{studio} studio"
+ },
+ "sections": {
+  "new": {
+   "nav": "What's new",
+   "eyebrow": "Patch {version}",
+   "title": "Every champion, rebuilt"
+  },
+  "champions": {
+   "nav": "Champions",
+   "eyebrow": "Roster",
+   "title": "Twelve champions"
+  },
+  "maps": {
+   "nav": "Maps",
+   "eyebrow": "Arenas",
+   "title": "Maps"
+  },
+  "community": {
+   "nav": "Community",
+   "eyebrow": "Map editor",
+   "title": "Build it. Publish it. Play it."
+  },
+  "modes": {
+   "nav": "Modes",
+   "eyebrow": "Play",
+   "title": "Modes"
   }
+ },
+ "features": [
+  {
+   "title": "12 reworked champions",
+   "text": "New models, animations, portraits, sounds and effects for the whole roster, each with a body and kit of their own."
+  },
+  {
+   "title": "Ultra quality",
+   "text": "Optional Ultra champion models: subdivided bodies laid onto their sculpts, with 4K texture maps baked in Blender."
+  },
+  {
+   "title": "More graphics options",
+   "text": "Upscaling, TAA and MSAA 4x, anisotropic filtering, texture and model detail, plus a CS-style crosshair editor with share codes."
+  },
+  {
+   "title": "Developer console",
+   "text": "Open it with the key left of 1: every setting, resolution, brightness, contrast and saturation from the command line."
+  },
+  {
+   "title": "Animated loading screens",
+   "text": "Every map loads behind its own animated comic scene."
+  },
+  {
+   "title": "Online and ranked",
+   "text": "Host a local server on UDP 7777, climb six ranked tiers and pick your skin before the match."
+  }
+ ],
+ "content": {
+  "champions": {},
+  "maps": {},
+  "modes": {},
+  "types": {}
+ }
 }

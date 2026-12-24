@@ -6,7 +6,7 @@
   <title></title>
   <meta name="description" content="">
   <meta name="theme-color" content="">
-  <link rel="icon" href="assets/favicon.png">
+  <link rel="icon" href="assets/brand/lastbands-mark.svg" type="image/svg+xml">
   <link rel="preload" href="data/site.json" as="fetch" crossorigin>
   <link rel="preload" href="data/game.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -16,7 +16,7 @@
   <a class="skip" href="#main" data-i18n="ui.skip"></a>
   <div class="progress" id="progress" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="brand" href="#top" data-site="game"></a>
+    <a class="brand" href="#top"><img id="brand-logo" width="399" height="64" alt=""><span class="visually-hidden" data-site="game"></span></a>
     <nav data-i18n-label="ui.nav_label"><ul id="nav"></ul></nav>
     <div class="lang" role="group" id="lang" data-i18n-label="ui.language_label"></div>
     <a class="btn btn-small" data-site-href="release.download" data-i18n="ui.cta"></a>
@@ -56,6 +56,22 @@
       <ul class="maps" id="map-list"></ul>
     </section>
 
+    <section id="community" class="band" aria-labelledby="community-title">
+      <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.community.eyebrow"></p><h2 id="community-title" data-i18n="sections.community.title"></h2></header>
+      <div class="community">
+        <div class="community-copy reveal">
+          <p class="lead" data-i18n="ui.community_lead"></p>
+          <ul class="points" id="community-points"></ul>
+          <a class="btn" data-site-href="release.download" data-i18n="ui.community_cta"></a>
+        </div>
+        <figure class="community-loading wipe">
+          <div class="map-media"><video id="editor-loading" muted loop playsinline preload="none"></video></div>
+          <figcaption class="eyebrow" data-i18n="ui.editor_loading"></figcaption>
+        </figure>
+      </div>
+      <ul class="shots" id="editor-shots"></ul>
+    </section>
+
     <section id="modes" class="band" aria-labelledby="modes-title">
       <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.modes.eyebrow"></p><h2 id="modes-title" data-i18n="sections.modes.title"></h2></header>
       <div class="tabs reveal" role="tablist" id="mode-tabs" data-i18n-label="ui.modes_label"></div>
@@ -64,14 +80,17 @@
   </main>
 
   <section class="credits" data-i18n-label="ui.credits_label">
-    <figure class="credit reveal">
-      <figcaption data-i18n="ui.studio_label"></figcaption>
+    <a class="credit reveal" id="studio-link">
+      <span class="eyebrow" data-i18n="ui.studio_label"></span>
       <img id="studio-logo" width="440" height="380" loading="lazy" alt="">
-    </figure>
-    <figure class="credit reveal">
-      <figcaption data-i18n="ui.collab_label"></figcaption>
+      <span class="link" data-i18n="ui.studio_cta"></span>
+    </a>
+    <a class="credit reveal" id="collab-link">
+      <span class="eyebrow" data-i18n="ui.collab_label"></span>
       <img id="collab-logo" width="310" height="375" loading="lazy" alt="">
-    </figure>
+      <span class="credit-text" data-i18n="ui.collab_text"></span>
+      <span class="link" data-i18n="ui.collab_cta"></span>
+    </a>
   </section>
 
   <footer class="footer">
@@ -97,10 +116,11 @@
   <template id="tpl-map">
     <li class="map wipe">
       <figure>
-        <div class="map-media"><img loading="lazy" decoding="async" alt=""></div>
+        <div class="map-media"><img loading="lazy" decoding="async" alt=""><video muted loop playsinline preload="none" aria-hidden="true"></video></div>
         <figcaption><h3></h3><ul class="tags tags-accent"></ul><p></p></figcaption>
       </figure>
     </li>
   </template>
+  <template id="tpl-shot"><li class="shot wipe"><img loading="lazy" decoding="async" width="1280" height="720" alt=""></li></template>
 </body>
 </html>

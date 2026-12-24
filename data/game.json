@@ -277,7 +277,8 @@
       "modes": [
         "Team Deathmatch"
       ],
-      "image": "assets/maps/alien_base.webp"
+      "image": "assets/maps/alien_base.webp",
+      "video": "assets/maps/alien_base.mp4"
     },
     {
       "name": "Dead Mall",
@@ -285,7 +286,8 @@
       "modes": [
         "Team Deathmatch"
       ],
-      "image": "assets/maps/mall.webp"
+      "image": "assets/maps/mall.webp",
+      "video": "assets/maps/mall.mp4"
     },
     {
       "name": "Military Base",
@@ -293,7 +295,8 @@
       "modes": [
         "Rescue"
       ],
-      "image": "assets/maps/military_base.webp"
+      "image": "assets/maps/military_base.webp",
+      "video": "assets/maps/military_base.mp4"
     },
     {
       "name": "Training Grounds",
@@ -301,7 +304,8 @@
       "modes": [
         "Team Deathmatch"
       ],
-      "image": "assets/maps/practice_yard.webp"
+      "image": "assets/maps/practice_yard.webp",
+      "video": "assets/maps/practice_yard.mp4"
     },
     {
       "name": "Reactor",
@@ -309,7 +313,8 @@
       "modes": [
         "Team Deathmatch"
       ],
-      "image": "assets/maps/reactor.webp"
+      "image": "assets/maps/reactor.webp",
+      "video": "assets/maps/reactor.mp4"
     },
     {
       "name": "Robot Factory",
@@ -317,7 +322,8 @@
       "modes": [
         "Team Deathmatch"
       ],
-      "image": "assets/maps/robot_factory.webp"
+      "image": "assets/maps/robot_factory.webp",
+      "video": "assets/maps/robot_factory.mp4"
     }
   ],
   "modes": [
@@ -341,5 +347,16 @@
       "description": "Coming Soon.",
       "available": false
     }
-  ]
+  ],
+  "editor": {
+    "loading": {
+      "poster": "assets/maps/map_editor.webp",
+      "video": "assets/maps/map_editor.mp4"
+    },
+    "screenshots": [
+      "assets/editor/place.webp",
+      "assets/editor/select.webp",
+      "assets/editor/textures.webp"
+    ]
+  }
 }

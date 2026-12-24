@@ -24,12 +24,17 @@
     "new",
     "champions",
     "maps",
+    "community",
     "modes"
   ],
   "footer_links": [
     {
       "key": "release_notes",
       "href": "https://github.com/MondMachine/LastBands-Releases/releases/latest"
+    },
+    {
+      "key": "studio_site",
+      "href": "https://mondmachine.github.io/"
     },
     {
       "key": "github",
@@ -39,7 +44,11 @@
   "brand": {
     "studio_logo": "assets/brand/mondmachine.svg",
     "collab_name": "L Studios",
-    "collab_logo": "assets/brand/lstudios.png"
+    "collab_logo": "assets/brand/lstudios.png",
+    "game_logo": "assets/brand/lastbands-logo.svg",
+    "game_mark": "assets/brand/lastbands-mark.svg",
+    "studio_url": "https://mondmachine.github.io/",
+    "collab_url": "https://www.lstudios.online/"
   },
   "sync": {
     "portrait_dir": "assets/ui/portraits",
@@ -68,7 +77,12 @@
       "range": [
         "range"
       ]
-    }
+    },
+    "video_width": 960,
+    "video_fps": 24,
+    "video_crf": 30,
+    "editor_loading_art": "Map Editor",
+    "editor_screenshots_dir": "Art/Screenshots/MapEditor"
   },
   "stat_max": 4,
   "motion": {
