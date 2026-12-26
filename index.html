@@ -10,117 +10,137 @@
   <link rel="preload" href="data/site.json" as="fetch" crossorigin>
   <link rel="preload" href="data/game.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <script type="module" src="script.js"></script>
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="ui.skip"></a>
-  <div class="progress" id="progress" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="brand" href="#top"><img id="brand-logo" width="399" height="64" alt=""><span class="visually-hidden" data-site="game"></span></a>
     <nav data-i18n-label="ui.nav_label"><ul id="nav"></ul></nav>
-    <div class="lang" role="group" id="lang" data-i18n-label="ui.language_label"></div>
-    <a class="btn btn-small" data-site-href="release.download" data-i18n="ui.cta"></a>
+    <a class="btn" data-site-href="release.download" data-i18n="ui.download"></a>
+    <div class="lang" id="lang">
+      <button class="lang-toggle" id="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+        <span id="lang-current"></span>
+      </button>
+      <ul class="lang-menu" id="lang-menu" hidden></ul>
+    </div>
   </header>
 
   <main id="main">
     <section id="top" class="hero" aria-labelledby="hero-title">
-      <ul class="hero-mosaic" id="hero-mosaic" aria-hidden="true"></ul>
-      <div class="hero-copy">
-        <ul class="chips reveal" id="hero-tags"></ul>
-        <h1 id="hero-title" class="hero-title"></h1>
-        <p class="lead reveal" data-i18n="ui.lead"></p>
-        <div class="cta reveal">
-          <a class="btn" data-site-href="release.download" data-i18n="ui.cta"></a>
-          <a class="link" data-site-href="release.notes" data-i18n="ui.release_notes"></a>
-        </div>
-        <ul class="meta reveal" id="release-meta"></ul>
-        <dl class="stats" id="stats"></dl>
+      <div class="hero-art" id="hero-art" aria-hidden="true"><img id="hero-image" width="1920" height="1080" alt=""></div>
+      <h1 id="hero-title"><img id="brand-logo" width="315" height="64" alt=""></h1>
+    </section>
+
+    <section class="intro page">
+      <p class="lead" data-i18n="ui.lead"></p>
+      <div class="get">
+        <a class="btn" data-site-href="release.download" data-i18n="ui.cta"></a>
+        <p class="note" data-i18n="ui.requirements"></p>
       </div>
     </section>
 
-    <div class="ticker" aria-hidden="true"><ul id="ticker"></ul></div>
-
-    <section id="new" class="band" aria-labelledby="new-title">
-      <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.new.eyebrow"></p><h2 id="new-title" data-i18n="sections.new.title"></h2></header>
-      <ul class="cells" id="features"></ul>
+    <section id="champions" class="page section" aria-labelledby="champions-title">
+      <h2 id="champions-title" data-i18n="sections.champions.title"></h2>
+      <div class="picker" id="picker" role="tablist" data-i18n-label="ui.pick_label"></div>
+      <div class="champion" id="champion" role="tabpanel">
+        <video id="champion-clip" width="880" height="800" role="img" muted loop playsinline preload="none"></video>
+        <div class="champion-text">
+          <h3 id="champion-name"></h3>
+          <p class="role" id="champion-role"></p>
+          <p id="champion-description"></p>
+          <div class="abilities" id="abilities" role="tablist" data-i18n-label="ui.abilities"></div>
+          <div id="ability" role="tabpanel">
+            <h4 id="ability-name"></h4>
+            <p id="ability-text"></p>
+          </div>
+          <dl class="stats" id="champion-stats"></dl>
+        </div>
+      </div>
     </section>
 
-    <section id="champions" class="band" aria-labelledby="champions-title">
-      <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.champions.eyebrow"></p><h2 id="champions-title" data-i18n="sections.champions.title"></h2></header>
-      <div class="filters reveal" role="group" id="type-filters" data-i18n-label="ui.filter_label"></div>
-      <ul class="roster" id="roster" aria-live="polite"></ul>
-    </section>
-
-    <section id="maps" class="band" aria-labelledby="maps-title">
-      <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.maps.eyebrow"></p><h2 id="maps-title" data-i18n="sections.maps.title"></h2></header>
+    <section id="maps" class="section" aria-labelledby="maps-title">
+      <h2 id="maps-title" class="page" data-i18n="sections.maps.title"></h2>
       <ul class="maps" id="map-list"></ul>
     </section>
 
-    <section id="community" class="band" aria-labelledby="community-title">
-      <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.community.eyebrow"></p><h2 id="community-title" data-i18n="sections.community.title"></h2></header>
-      <div class="community">
-        <div class="community-copy reveal">
-          <p class="lead" data-i18n="ui.community_lead"></p>
-          <ul class="points" id="community-points"></ul>
-          <a class="btn" data-site-href="release.download" data-i18n="ui.community_cta"></a>
-        </div>
-        <figure class="community-loading wipe">
-          <div class="map-media"><video id="editor-loading" muted loop playsinline preload="none"></video></div>
-          <figcaption class="eyebrow" data-i18n="ui.editor_loading"></figcaption>
-        </figure>
-      </div>
+    <section id="community" class="page section" aria-labelledby="community-title">
+      <h2 id="community-title" data-i18n="sections.community.title"></h2>
+      <p class="lead" data-i18n="ui.community_lead"></p>
       <ul class="shots" id="editor-shots"></ul>
+      <figure class="editor-loading">
+        <video id="editor-loading" muted loop playsinline preload="none"></video>
+        <figcaption class="note" data-i18n="ui.editor_loading"></figcaption>
+      </figure>
     </section>
 
-    <section id="modes" class="band" aria-labelledby="modes-title">
-      <header class="band-head reveal"><p class="eyebrow" data-i18n="sections.modes.eyebrow"></p><h2 id="modes-title" data-i18n="sections.modes.title"></h2></header>
-      <div class="tabs reveal" role="tablist" id="mode-tabs" data-i18n-label="ui.modes_label"></div>
-      <div class="mode-panel" role="tabpanel" id="mode-panel" tabindex="0"></div>
+    <section id="modes" class="section" aria-labelledby="modes-title">
+      <h2 id="modes-title" class="page" data-i18n="sections.modes.title"></h2>
+      <div id="mode-list"></div>
+    </section>
+
+    <section class="section ranked" aria-labelledby="ranked-title">
+      <div class="page">
+        <h2 id="ranked-title" data-i18n="ranked.title"></h2>
+        <p class="lead" data-i18n="ranked.text"></p>
+      </div>
+      <ul class="ranks" id="ranks"></ul>
+      <div class="page rules">
+        <p id="ranked-rules"></p>
+        <p id="ranked-note"></p>
+      </div>
+    </section>
+
+    <section id="new" class="page section" aria-labelledby="new-title">
+      <h2 id="new-title" data-i18n="sections.new.title"></h2>
+      <ul class="news" id="news"></ul>
+      <a data-site-href="release.notes" data-i18n="ui.release_notes"></a>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="page">
+        <h2 id="closing-title" data-i18n="ui.closing"></h2>
+        <a class="btn" data-site-href="release.download" data-i18n="ui.cta"></a>
+      </div>
+      <video id="lineup" width="1920" height="720" muted loop playsinline preload="none" aria-hidden="true"></video>
     </section>
   </main>
 
-  <section class="credits" data-i18n-label="ui.credits_label">
-    <a class="credit reveal" id="studio-link">
-      <span class="eyebrow" data-i18n="ui.studio_label"></span>
-      <img id="studio-logo" width="440" height="380" loading="lazy" alt="">
-      <span class="link" data-i18n="ui.studio_cta"></span>
-    </a>
-    <a class="credit reveal" id="collab-link">
-      <span class="eyebrow" data-i18n="ui.collab_label"></span>
-      <img id="collab-logo" width="310" height="375" loading="lazy" alt="">
-      <span class="credit-text" data-i18n="ui.collab_text"></span>
-      <span class="link" data-i18n="ui.collab_cta"></span>
-    </a>
-  </section>
-
-  <footer class="footer">
-    <p id="copyright"></p>
-    <ul id="footer-links"></ul>
+  <footer class="footer page">
+    <div class="credits">
+      <a id="studio-link"><img width="316" height="350" loading="lazy" data-i18n-alt="ui.studio_label" alt=""><span class="part part-main" aria-hidden="true"></span><span class="part part-tool" aria-hidden="true"></span></a>
+      <a id="collab-link"><img width="310" height="375" loading="lazy" data-i18n-alt="ui.collab_label" alt=""><span class="part part-main" aria-hidden="true"></span><span class="part part-tool" aria-hidden="true"></span></a>
+    </div>
+    <div class="legal">
+      <ul id="footer-links"></ul>
+      <p id="copyright"></p>
+    </div>
   </footer>
 
-  <template id="tpl-feature"><li class="cell wipe"><span class="cell-index"></span><h3></h3><p></p></li></template>
-  <template id="tpl-champion">
-    <li class="champion wipe">
-      <article>
-        <div class="champion-media"><img loading="lazy" decoding="async" width="512" height="512" alt=""><span class="reticle" aria-hidden="true"></span></div>
-        <div class="champion-body">
-          <h3></h3>
-          <p class="role"></p>
-          <p class="desc"></p>
-          <dl class="bars"></dl>
-          <ul class="tags"></ul>
-        </div>
-      </article>
-    </li>
-  </template>
   <template id="tpl-map">
-    <li class="map wipe">
-      <figure>
-        <div class="map-media"><img loading="lazy" decoding="async" alt=""><video muted loop playsinline preload="none" aria-hidden="true"></video></div>
-        <figcaption><h3></h3><ul class="tags tags-accent"></ul><p></p></figcaption>
-      </figure>
+    <li>
+      <div class="map-media"><img loading="lazy" decoding="async" width="1280" height="720" alt=""><video muted loop playsinline preload="none" aria-hidden="true"></video></div>
+      <div class="map-caption page">
+        <div><h3></h3><p class="role"></p></div>
+        <p class="map-text"></p>
+      </div>
     </li>
   </template>
-  <template id="tpl-shot"><li class="shot wipe"><img loading="lazy" decoding="async" width="1280" height="720" alt=""></li></template>
+  <template id="tpl-mode">
+    <article class="mode">
+      <div class="mode-intro page">
+        <h3></h3>
+        <p></p>
+      </div>
+      <div class="mode-media"><video muted loop playsinline preload="none"></video></div>
+      <div class="page">
+        <ol class="steps"></ol>
+        <div class="says"></div>
+      </div>
+    </article>
+  </template>
+  <template id="tpl-rank"><li><div class="head"></div><span></span></li></template>
+  <template id="tpl-news"><li><div class="media"></div><h3></h3><p></p></li></template>
+  <template id="tpl-shot"><li><img loading="lazy" decoding="async" width="1280" height="720" alt=""></li></template>
 </body>
 </html>

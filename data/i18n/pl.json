@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "title": "{game}",
+    "description": "{game}, darmowy hero shooter 5v5 na Windows od {studio}."
+  },
+  "ui": {
+    "skip": "Przejdź do treści",
+    "nav_label": "Sekcje",
+    "language_label": "Język",
+    "lead": "Darmowy hero shooter 5v5 na Windows. Wybierz jednego z dwunastu bohaterów i walcz na zrujnowanych mapach, gdzie pękają ściany, a wraki samochodów wybuchają.",
+    "cta": "Pobierz za darmo",
+    "release_notes": "Przeczytaj pełne informacje o wersji",
+    "studio_label": "{game} to gra studia {studio}",
+    "collab_label": "tworzona razem z L Studios",
+    "map_alt": "Grafika ekranu ładowania mapy {name}",
+    "community_lead": "Edytor własnych map jest dołączony do gry. Buduj z bloków, obiektów i elementów do zniszczenia, maluj je teksturami z gry, wybierz tryb, niebo i muzykę, a potem przetestuj mapę i opublikuj ją dla innych.",
+    "editor_loading": "Edytor też ma własny ekran ładowania.",
+    "editor_shot_alt": "Zrzut ekranu edytora map {name}",
+    "studio_site": "Studio {studio}",
+    "requirements": "Wymaga 64-bitowego Windows 10 lub 11. Launcher sam aktualizuje grę.",
+    "pick_label": "Wybierz bohatera",
+    "abilities": "Umiejętności",
+    "github": "GitHub",
+    "champion_stats": {
+      "health": "Zdrowie",
+      "damage": "Obrażenia",
+      "speed": "Szybkość",
+      "range": "Zasięg"
+    },
+    "download": "Pobierz",
+    "closing": "Wybierz swojego i ruszaj do walki"
+  },
+  "sections": {
+    "new": {
+      "nav": "Nowości",
+      "title": "Nowości w {version}"
+    },
+    "champions": {
+      "nav": "Bohaterowie",
+      "title": "Bohaterowie"
+    },
+    "maps": {
+      "nav": "Mapy",
+      "title": "Mapy"
+    },
+    "community": {
+      "nav": "Społeczność",
+      "title": "Twórz własne mapy"
+    },
+    "modes": {
+      "nav": "Tryby",
+      "title": "Tryby gry"
+    }
+  },
+  "features": [
+    {
+      "title": "Bohaterowie",
+      "text": "Przebudowaliśmy całą dwunastkę: nowe modele, animacje, portrety, dźwięki i efekty. Jeśli twój komputer da radę, są dokładniejsze modele bohaterów z teksturami 4K."
+    },
+    {
+      "title": "Grafika",
+      "text": "Dodaliśmy skalowanie obrazu, TAA, MSAA 4x i filtrowanie anizotropowe oraz osobne ustawienia szczegółowości tekstur i modeli."
+    },
+    {
+      "title": "Celownik",
+      "text": "Możesz teraz edytować swój celownik i udostępnić go kodem. Przesuwaj go po filmie i kliknij, aby wypróbować inny."
+    },
+    {
+      "title": "Konsola",
+      "text": "Naciśnij klawisz po lewej stronie 1, aby zmienić dowolne ustawienie, wpisując je."
+    },
+    {
+      "title": "Ekrany ładowania",
+      "text": "Każda mapa ma podczas ładowania własną animowaną scenę komiksową."
+    },
+    {
+      "title": "Wspólna gra",
+      "text": "Załóż mecz w sieci lokalnej, awansuj przez sześć rang i wybierz skórkę przed rozpoczęciem."
+    }
+  ],
+  "content": {
+    "champions": {
+      "Eyesteel": {
+        "role": "Strzelec wspinający się po ścianach",
+        "description": "Mechaniczne oko na nogach z ostrzy. Wspina się po ścianach, buja na pajęczynach i strzela z daleka.",
+        "abilities": {
+          "ReflectShield": "Tka przed sobą sieć, która odsyła ataki do strzelca, dopóki nie pęknie.",
+          "WebSwing": "Przykleja nić do ściany lub sufitu i się na niej buja.",
+          "WebShot": "Strzela siecią, która rani i spowalnia złapanego.",
+          "WebBurst": "Rozrzuca pajęczyny dookoła i ogłusza wszystkich w pobliżu."
+        }
+      },
+      "Octoslash": {
+        "role": "Drapieżnik z mackami",
+        "description": "Obcy o kolczastych mackach. Przyciąga wrogów albo na nich skacze, mocno tnie z bliska i miażdży wszystkich dookoła.",
+        "abilities": {
+          "HeadTentacle": "Wbija sobie mackę w głowę: traci trochę zdrowia, ale przyspiesza.",
+          "StarLeap": "Skacze łukiem i spada na wybranego wroga.",
+          "TentaclePull": "Chwyta wroga z daleka i ciągnie go do siebie.",
+          "TentacleCrush": "Trzyma i miażdży wszystkich dookoła."
+        }
+      },
+      "Tankor-RT20": {
+        "role": "Tank",
+        "description": "Chodząca forteca. Składa się w czołg, osłania drużynę tarczami i pali wszystko przed sobą.",
+        "abilities": {
+          "TankForm": "Składa się w szybki czołg i wraca do postaci robota.",
+          "FireGrenade": "Rzuca granatem, który podpala podłogę.",
+          "TeamShield": "Osłania tarczą siebie i pobliskich sojuszników.",
+          "ChestRay": "Otwiera pierś i pali wszystko przed sobą."
+        }
+      },
+      "Magnimus": {
+        "role": "Tytan lawy",
+        "description": "Ogromny tytan lawy. Powolny i prawie niezniszczalny: płonące pięści, lawa i sługi, którymi się żywi.",
+        "abilities": {
+          "SummonMinions": "Przywołuje sługi z lawy, które za niego walczą.",
+          "LavaVomit": "Pluje lawą, która parzy i spowalnia.",
+          "AbsorbMinions": "Wchłania swoje sługi i się nimi leczy.",
+          "Eruption": "Uderza w ziemię, a lawa wybucha dookoła."
+        }
+      },
+      "Ryzer": {
+        "role": "Strzelec energetyczny",
+        "description": "Biało-złoty pancerz pełen energii. Prawa ręka zmienia się w działo, lata na silnikach i wysyła przodem hologramy.",
+        "abilities": {
+          "PowerRay": "Gruby promień, który przebija wszystkich wrogów aż do pierwszej ściany i ich odpycha.",
+          "Holograms": "Wysyła swoje kopie ze światła, które też strzelają.",
+          "Thrusters": "Lata, dopóki starcza mu energii.",
+          "SuperSpeed": "Przez chwilę biega szybciej niż ktokolwiek."
+        }
+      },
+      "Trasher": {
+        "role": "Trujący nękacz",
+        "description": "Szczerząca się szmata pełna toksycznych much. Unosi się, zatruwa z daleka i nasyła na ciebie swój rój.",
+        "abilities": {
+          "FlyFloat": "Muchy unoszą go nad ziemię.",
+          "FlyStorm": "Chmura much krąży wokół niego i zatruwa każdego, kto się zbliży.",
+          "PoisonBomb": "Rzuca workiem trucizny, który pęka tam, gdzie spadnie.",
+          "HuntingFlies": "Nasyła rój na jednego wroga i goni go nawet za rogiem."
+        }
+      },
+      "Eccho": {
+        "role": "Zwiadowca z dronami",
+        "description": "Opancerzony zwiadowca z dźwiękowym plecakiem odrzutowym. Paraliżuje z daleka, a polowanie zostawia dronom.",
+        "abilities": {
+          "SonicJet": "Startuje i lata przez kilka sekund.",
+          "ParalysisRay": "Promień, po którym trafiony nie może się ruszyć.",
+          "HunterDrone": "Wypuszcza drona, który sam szuka wrogów i do nich strzela.",
+          "Drone": "Sam pilotuje uzbrojonego drona i pokazuje drużynie, gdzie są wrogowie."
+        }
+      },
+      "Firenight": {
+        "role": "Zmutowany rewolwerowiec",
+        "description": "Kolczasty rosyjski mutant. Zamienia dwa działa na strzelbę, zrzuca spowalniające zarodniki, lata i opancerza się.",
+        "abilities": {
+          "WeaponSwap": "Zamienia dwa działa na strzelbę i z powrotem.",
+          "SpikeRing": "Strzela kolcami we wszystkie strony, raniąc i spowalniając.",
+          "Flight": "Rozkłada skrzydła i lata.",
+          "Armor": "Jego skóra zmienia się w metal: nic go nie rani, chodzi wolniej i leczy się każdym zabójstwem."
+        }
+      },
+      "Dolliewoo": {
+        "role": "Wojowniczka / wsparcie",
+        "description": "Demon z ciała. Leczy się każdym ciosem, przeklina tych, na których patrzy, rzuca własną pięścią i połyka wszystkich dookoła.",
+        "abilities": {
+          "ExplosiveFist": "Jej pięść odlatuje, wybucha i wraca do ręki.",
+          "StunPunch": "Cios, który ogłusza wszystkich przed nią.",
+          "ShareLife": "Oddaje część swojego zdrowia rannemu sojusznikowi.",
+          "Devour": "Połyka wszystkich dookoła i wypluwa ich ogłuszonych."
+        }
+      },
+      "Obstricrops": {
+        "role": "Trujący osiłek",
+        "description": "Dwóch łowców zrośniętych w jedno ciało. Szpony zatruwają, szarża ogłusza, a jednego wroga potrafi oślepić; gdy ginie, jeden z dwóch wstaje.",
+        "abilities": {
+          "ClawDash": "Szarżuje ze szponami i ogłusza wroga, na którego wpadnie.",
+          "PoisonThorn": "Strzela cierniem, który zatruwa trafionego.",
+          "Blindness": "Pluje czarnym tuszem, który oślepia wroga.",
+          "Regenerate": "Odzyskuje część zdrowia."
+        }
+      },
+      "Ronan": {
+        "role": "Krwawy pojedynkowicz",
+        "description": "Łowca nagród, w połowie szkielet. Rzuca sztyletami powodującymi krwawienie, podchodzi z elektrycznym i wpada w szał.",
+        "abilities": {
+          "Dash": "Bardzo szybki zryw, dobry do ataku i do ucieczki.",
+          "HighJump": "Przez kilka sekund skacze o wiele wyżej.",
+          "ElectricDagger": "Chowa sztylety do rzucania i wyciąga elektryczny do walki z bliska.",
+          "Berserk": "Wpada w szał: bije mocniej, więcej wytrzymuje i szybciej biega."
+        }
+      },
+      "MadamFreak": {
+        "role": "Czarodziejka",
+        "description": "Stara jednooka wiedźma na wózku. Przeklina tych, na których się gapi, otwiera portale dla drużyny, hipnotyzuje i tworzy pola kolców.",
+        "abilities": {
+          "Portal": "Otwiera portal i przechodzi przez niego z sojusznikami obok.",
+          "Turbo": "Jej wózek sypie iskrami i jedzie szybciej.",
+          "Hypnosis": "Wpatruje się we wroga i usypia go, dopóki ktoś go nie uderzy.",
+          "SpikeZone": "Z ziemi wychodzą kolce; kto ma mało zdrowia, ten tam ginie."
+        }
+      }
+    },
+    "maps": {
+      "Alien Base": {
+        "name": "Baza obcych",
+        "description": "Ruiny miasta z lawy pod gigantycznym organizmem obcych: dwie rzeki lawy z mostami, wypatroszone budynki i unoszące się statki."
+      },
+      "Dead Mall": {
+        "name": "Martwa galeria",
+        "description": "Zrujnowana galeria handlowa pod rozbitym świetlikiem: dwa piętra splądrowanych sklepów, ruchome schody, fontanna z zieloną wodą i stalowe drzwi, które można rozstrzelać. Kanistry z benzyną wybuchają, a ogień biegnie po rozlanym paliwie. Z tyłu zawalony parking pełen wybuchających aut."
+      },
+      "Military Base": {
+        "name": "Baza wojskowa",
+        "description": "Pustynna baza za betonowymi murami: hangary z czołgami, lądowisko i skład paliwa. Pod spodem tunel z pojazdami opancerzonymi, drzwi pancerne i centrum dowodzenia, w którym przetrzymywani są ocaleni. To mapa trybu Ratunek."
+      },
+      "Training Grounds": {
+        "name": "Poligon",
+        "description": "Mały dziedziniec otoczony murem, do szybkich testów."
+      },
+      "Reactor": {
+        "name": "Reaktor",
+        "description": "Szyb opuszczonego reaktora jądrowego: zardzewiały zbiornik pośrodku, ściany do zniszczenia, toksyczne beczki, tunele i hala chłodzenia poniżej. Rozbij popękaną podłogę, żeby zejść na dół."
+      },
+      "Robot Factory": {
+        "name": "Fabryka robotów",
+        "description": "Opuszczona hala montażowa: roboty wiszące na dźwigach, zepsute rdzewiejące na podłodze, taśmociągi, pomosty i tunele za żółtymi stalowymi drzwiami."
+      }
+    },
+    "modes": {
+      "Rescue": {
+        "name": "Ratunek",
+        "description": "Dwie pięcioosobowe drużyny. Jedna wyprowadza ocalonych z bazy, druga ich tam trzyma.",
+        "steps": [
+          {
+            "title": "Znajdź ich",
+            "text": "Ocaleni są w bazie. Stań na chwilę obok jednego z nich, a pójdzie za tobą."
+          },
+          {
+            "title": "Wyprowadź ich",
+            "text": "Prowadź ich na powierzchnię w otoczeniu drużyny. Jeśli zginiesz, zostaną tam, gdzie są."
+          },
+          {
+            "title": "Dotrzyj do ewakuacji",
+            "text": "Doprowadź do strefy co najmniej połowę, a runda jest twoja."
+          },
+          {
+            "title": "Albo ich zatrzymaj",
+            "text": "W obronie trzymaj ich w środku, aż minie {round_time} sekund."
+          }
+        ],
+        "note": "Mecz wygrywa drużyna, która pierwsza wygra {win_rounds} rundy, a strony zmieniają się po rundzie {swap_after}. Jeśli zginiesz, wracasz dopiero w następnej rundzie."
+      },
+      "Team Deathmatch": {
+        "name": "Drużynowy deathmatch",
+        "description": "Dwie pięcioosobowe drużyny i żadnego rozejmu: liczy się każda eliminacja.",
+        "steps": [
+          {
+            "title": "Pięciu na pięciu",
+            "text": "Każdy pokonany wróg to punkt dla twojej drużyny."
+          },
+          {
+            "title": "Zaraz wracasz",
+            "text": "Jeśli zginiesz, wracasz do bazy po {respawn_time} sekundach."
+          },
+          {
+            "title": "Pierwsi do {score_to_win}",
+            "text": "Wygrywa drużyna, która dojdzie tam pierwsza."
+          }
+        ]
+      }
+    }
+  },
+  "ranked": {
+    "title": "Rankingowe",
+    "text": "Sześć rang, od Scrap do Top Global. Pierwsze pięć ma po trzy dywizje.",
+    "rules": "Rozegraj {placement_matches} meczów, a twoje zwycięstwa ustalą pierwszą rangę. Wygrana daje {win_points} punktów, a porażka zabiera {loss_points}. Co {points_per_division} punktów awansujesz o dywizję. Po awansie {protection_losses} kolejne porażki nie zrzucą cię niżej.",
+    "note": "Mecze rankingowe rozgrywa się na serwerze lokalnym, z co najmniej jedną osobą w drużynie przeciwnej. Wyjście z meczu liczy się jako porażka."
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "title": "{game}",
+    "description": "{game}, uno sparatutto a eroi 5v5 gratuito per Windows di {studio}."
+  },
+  "ui": {
+    "skip": "Vai al contenuto",
+    "nav_label": "Sezioni",
+    "language_label": "Lingua",
+    "lead": "Uno sparatutto a eroi 5v5 gratuito per Windows. Scegli uno dei dodici campioni e combatti in mappe in rovina dove i muri si rompono e le auto abbandonate esplodono.",
+    "cta": "Scarica gratis",
+    "release_notes": "Leggi le note complete della versione",
+    "studio_label": "{game} è un gioco di {studio}",
+    "collab_label": "realizzato insieme a L Studios",
+    "map_alt": "Illustrazione della schermata di caricamento di {name}",
+    "community_lead": "L'editor per le mappe personalizzate è incluso nel gioco. Costruisci con blocchi, oggetti ed elementi distruttibili, dipingili con le texture del gioco, scegli modalità, cielo e musica, poi prova la mappa e pubblicala per tutti gli altri.",
+    "editor_loading": "Anche l'editor ha la sua schermata di caricamento.",
+    "editor_shot_alt": "Schermata dell'editor di mappe {name}",
+    "studio_site": "Lo studio {studio}",
+    "requirements": "Richiede Windows 10 o 11 a 64 bit. Il launcher tiene aggiornato il gioco.",
+    "pick_label": "Scegli un campione",
+    "abilities": "Abilità",
+    "github": "GitHub",
+    "champion_stats": {
+      "health": "Salute",
+      "damage": "Danno",
+      "speed": "Velocità",
+      "range": "Portata"
+    },
+    "download": "Scarica",
+    "closing": "Scegli il tuo e scendi in campo"
+  },
+  "sections": {
+    "new": {
+      "nav": "Novità",
+      "title": "Novità della {version}"
+    },
+    "champions": {
+      "nav": "Campioni",
+      "title": "Campioni"
+    },
+    "maps": {
+      "nav": "Mappe",
+      "title": "Mappe"
+    },
+    "community": {
+      "nav": "Community",
+      "title": "Crea le tue mappe"
+    },
+    "modes": {
+      "nav": "Modalità",
+      "title": "Modalità di gioco"
+    }
+  },
+  "features": [
+    {
+      "title": "Campioni",
+      "text": "Li abbiamo rifatti tutti e dodici, con modelli, animazioni, ritratti, suoni ed effetti nuovi. Se il tuo PC regge, ci sono modelli dei campioni più dettagliati con texture 4K."
+    },
+    {
+      "title": "Grafica",
+      "text": "Abbiamo aggiunto upscaling, TAA, MSAA 4x e filtro anisotropico, e impostazioni separate per il dettaglio di texture e modelli."
+    },
+    {
+      "title": "Mirino",
+      "text": "Ora puoi modificare il mirino e condividerlo con un codice. Muovilo sul video e fai clic per provarne un altro."
+    },
+    {
+      "title": "Console",
+      "text": "Premi il tasto a sinistra dell'1 per cambiare qualsiasi impostazione scrivendola."
+    },
+    {
+      "title": "Schermate di caricamento",
+      "text": "Ogni mappa ha la sua scena a fumetti animata durante il caricamento."
+    },
+    {
+      "title": "Giocare insieme",
+      "text": "Crea una partita nella tua rete locale, scala sei ranghi e scegli la skin prima di iniziare."
+    }
+  ],
+  "content": {
+    "champions": {
+      "Eyesteel": {
+        "role": "Tiratore arrampicamuri",
+        "description": "Occhio meccanico su zampe a lama. Scala i muri, si dondola sulle ragnatele e spara da lontano.",
+        "abilities": {
+          "ReflectShield": "Tesse davanti a sé una tela che rimanda gli attacchi a chi li ha sparati, finché non si rompe.",
+          "WebSwing": "Attacca un filo a un muro o al soffitto e ci si dondola.",
+          "WebShot": "Spara una rete che ferisce e rallenta chi cattura.",
+          "WebBurst": "Lancia ragnatele tutto intorno e stordisce chi è vicino."
+        }
+      },
+      "Octoslash": {
+        "role": "Predatore tentacolare",
+        "description": "Alieno dai tentacoli spinosi. Trascina a sé i nemici o ci salta sopra, colpisce forte da vicino e stritola chi ha intorno.",
+        "abilities": {
+          "HeadTentacle": "Si pianta un tentacolo in testa: gli costa un po' di salute e lo rende più veloce.",
+          "StarLeap": "Salta ad arco e atterra sul nemico che sceglie.",
+          "TentaclePull": "Afferra un nemico da lontano e lo trascina a sé.",
+          "TentacleCrush": "Blocca e stritola tutti quelli che ha intorno."
+        }
+      },
+      "Tankor-RT20": {
+        "role": "Tank",
+        "description": "Fortezza ambulante. Si ripiega in un carro armato, protegge la squadra con gli scudi e brucia tutto ciò che ha davanti.",
+        "abilities": {
+          "TankForm": "Si ripiega in un carro armato veloce e torna robot.",
+          "FireGrenade": "Lancia una granata che lascia il pavimento in fiamme.",
+          "TeamShield": "Mette uno scudo a sé stesso e agli alleati vicini.",
+          "ChestRay": "Apre il petto e brucia tutto ciò che ha davanti."
+        }
+      },
+      "Magnimus": {
+        "role": "Titano di lava",
+        "description": "Colossale titano di lava. Lento e quasi indistruttibile: pugni ardenti, lava e servitori di cui si nutre.",
+        "abilities": {
+          "SummonMinions": "Evoca servitori di lava che combattono per lui.",
+          "LavaVomit": "Sputa lava che brucia e rallenta.",
+          "AbsorbMinions": "Riassorbe i suoi servitori e si cura con loro.",
+          "Eruption": "Colpisce il suolo e la lava esplode intorno a lui."
+        }
+      },
+      "Ryzer": {
+        "role": "Tiratore a energia",
+        "description": "Armatura bianca e oro carica di energia. Il braccio destro diventa un cannone, vola con i propulsori e manda avanti ologrammi.",
+        "abilities": {
+          "PowerRay": "Un raggio spesso che attraversa tutti i nemici fino al primo muro e li respinge.",
+          "Holograms": "Manda avanti copie di sé fatte di luce, che sparano anche loro.",
+          "Thrusters": "Vola finché gli resta energia.",
+          "SuperSpeed": "Per un po' corre più veloce di chiunque."
+        }
+      },
+      "Trasher": {
+        "role": "Disturbatore velenoso",
+        "description": "Uno straccio ghignante pieno di mosche tossiche. Fluttua, avvelena da lontano e ti scatena addosso il suo sciame.",
+        "abilities": {
+          "FlyFloat": "Le sue mosche lo sollevano da terra.",
+          "FlyStorm": "Una nube di mosche gli gira intorno e avvelena chi si avvicina.",
+          "PoisonBomb": "Lancia un sacco di veleno che scoppia dove cade.",
+          "HuntingFlies": "Scatena lo sciame contro un nemico e lo insegue anche dietro gli angoli."
+        }
+      },
+      "Eccho": {
+        "role": "Ricognitore con droni",
+        "description": "Soldato corazzato da ricognizione con jetpack sonico. Paralizza da lontano e lascia la caccia ai suoi droni.",
+        "abilities": {
+          "SonicJet": "Decolla e vola per qualche secondo.",
+          "ParalysisRay": "Un raggio che impedisce di muoversi a chi colpisce.",
+          "HunterDrone": "Libera un drone che cerca i nemici e spara da solo.",
+          "Drone": "Pilota lui stesso un drone armato e mostra alla squadra dove sono i nemici."
+        }
+      },
+      "Firenight": {
+        "role": "Pistolero mutante",
+        "description": "Mutante russo tutto spine. Passa dai due cannoni a un fucile a pompa, lascia spore che rallentano, vola e si corazza.",
+        "abilities": {
+          "WeaponSwap": "Scambia i due cannoni con un fucile a pompa, e viceversa.",
+          "SpikeRing": "Spara aculei in ogni direzione che feriscono e rallentano.",
+          "Flight": "Apre le ali e vola.",
+          "Armor": "La pelle gli diventa metallo: niente lo ferisce, cammina più piano e si cura a ogni uccisione."
+        }
+      },
+      "Dolliewoo": {
+        "role": "Lottatrice / supporto",
+        "description": "Demone di carne. Si cura a ogni pugno, maledice chi guarda, lancia il proprio pugno e inghiotte chi ha intorno.",
+        "abilities": {
+          "ExplosiveFist": "Il suo pugno vola via, esplode e torna al braccio.",
+          "StunPunch": "Un pugno che stordisce tutti quelli che ha davanti.",
+          "ShareLife": "Dà parte della propria salute a un alleato ferito.",
+          "Devour": "Inghiotte tutti quelli che ha intorno e li risputa storditi."
+        }
+      },
+      "Obstricrops": {
+        "role": "Lottatore velenoso",
+        "description": "Due cacciatori fusi in un corpo solo. Gli artigli avvelenano, lo scatto stordisce e può accecare un nemico; quando muore, uno dei due si rialza.",
+        "abilities": {
+          "ClawDash": "Carica con gli artigli e stordisce il nemico che travolge.",
+          "PoisonThorn": "Spara una spina che avvelena chi colpisce.",
+          "Blindness": "Sputa inchiostro nero che acceca un nemico.",
+          "Regenerate": "Recupera parte della salute."
+        }
+      },
+      "Ronan": {
+        "role": "Duellante sanguinario",
+        "description": "Cacciatore di taglie mezzo scheletro. Lancia pugnali che fanno sanguinare, si avvicina con uno elettrico e va in furia.",
+        "abilities": {
+          "Dash": "Uno scatto rapidissimo, buono per entrare o per scappare.",
+          "HighJump": "Per qualche secondo salta molto più in alto.",
+          "ElectricDagger": "Mette via i pugnali da lancio e ne estrae uno elettrico per il corpo a corpo.",
+          "Berserk": "Perde la testa: colpisce più forte, resiste di più e corre di più."
+        }
+      },
+      "MadamFreak": {
+        "role": "Maga",
+        "description": "Vecchia strega con un occhio solo in sedia a rotelle. Maledice chi fissa, apre portali per la squadra, ipnotizza e fa spuntare campi di spine.",
+        "abilities": {
+          "Portal": "Apre un portale e lo attraversa con gli alleati che ha accanto.",
+          "Turbo": "La sua sedia a rotelle fa scintille e corre di più.",
+          "Hypnosis": "Fissa un nemico e lo addormenta finché qualcuno non lo colpisce.",
+          "SpikeZone": "Dal suolo escono spuntoni; chi ha poca salute muore lì."
+        }
+      }
+    },
+    "maps": {
+      "Alien Base": {
+        "name": "Base aliena",
+        "description": "Rovine di una città di lava sotto un gigantesco organismo alieno: due fiumi di lava con ponti, edifici sventrati e navi aliene sospese."
+      },
+      "Dead Mall": {
+        "name": "Centro commerciale morto",
+        "description": "Centro commerciale in rovina sotto un lucernario rotto: due piani di negozi saccheggiati, scale mobili, una fontana di acqua verde e porte di servizio in acciaio da abbattere. Le taniche di benzina esplodono e il fuoco corre lungo le scie. Sul retro, un parcheggio crollato pieno di auto che esplodono."
+      },
+      "Military Base": {
+        "name": "Base militare",
+        "description": "Base nel deserto dietro muri di cemento: hangar con carri armati, eliporto e deposito di carburante. Sotto, un tunnel di mezzi corazzati, porte blindate e il centro di comando dove sono tenuti i sopravvissuti. È la mappa di Salvataggio."
+      },
+      "Training Grounds": {
+        "name": "Campo di addestramento",
+        "description": "Piccolo cortile recintato, per prove veloci."
+      },
+      "Reactor": {
+        "name": "Reattore",
+        "description": "Fossa di un reattore nucleare abbandonato: un recipiente arrugginito al centro, muri distruttibili, barili tossici, tunnel e una sala di raffreddamento sotto. Rompi il pavimento crepato per scendere."
+      },
+      "Robot Factory": {
+        "name": "Fabbrica di robot",
+        "description": "Capannone di montaggio abbandonato: robot appesi alle gru, altri rotti ad arrugginire a terra, nastri trasportatori, passerelle e tunnel dietro porte d'acciaio gialle."
+      }
+    },
+    "modes": {
+      "Rescue": {
+        "name": "Salvataggio",
+        "description": "Due squadre da cinco. Una porta i sopravvissuti fuori dalla base, l'altra li trattiene.",
+        "steps": [
+          {
+            "title": "Trovali",
+            "text": "I sopravvissuti sono dentro la base. Resta un momento accanto a uno di loro e ti seguirà."
+          },
+          {
+            "title": "Portali fuori",
+            "text": "Guidali in superficie con la squadra intorno. Se cadi, restano dove sono."
+          },
+          {
+            "title": "Raggiungi l'estrazione",
+            "text": "Portane almeno metà nella zona e il round è tuo."
+          },
+          {
+            "title": "Oppure fermali",
+            "text": "Quando difendi, trattienili dentro finché non scadono i {round_time} secondi."
+          }
+        ],
+        "note": "Vince la partita la prima squadra che conquista {win_rounds} round, e si cambia lato dopo il round {swap_after}. Se muori, resti fuori fino al round successivo."
+      },
+      "Team Deathmatch": {
+        "name": "Deathmatch a squadre",
+        "description": "Due squadre da cinque e nessuna tregua: ogni eliminazione conta.",
+        "steps": [
+          {
+            "title": "Cinque contro cinque",
+            "text": "Ogni nemico che elimini è un punto per la tua squadra."
+          },
+          {
+            "title": "Subito di nuovo in gioco",
+            "text": "Se cadi, torni alla tua base in {respawn_time} secondi."
+          },
+          {
+            "title": "La prima a {score_to_win}",
+            "text": "Vince la squadra che ci arriva per prima."
+          }
+        ]
+      }
+    }
+  },
+  "ranked": {
+    "title": "Classificata",
+    "text": "Sei ranghi, da Scrap a Top Global. I primi cinque hanno tre divisioni ciascuno.",
+    "rules": "Gioca {placement_matches} partite e le tue vittorie decidono il primo rango. Una vittoria dà {win_points} punti e una sconfitta ne toglie {loss_points}. Ogni {points_per_division} punti sali di divisione. Dopo essere salito, le {protection_losses} sconfitte successive non ti fanno scendere.",
+    "note": "Le partite classificate si giocano su un server locale, con almeno una persona nell'altra squadra. Se abbandoni, vale come sconfitta."
+  }
+}

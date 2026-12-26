@@ -11,6 +11,36 @@
       "code": "es",
       "label": "ES",
       "name": "Español"
+    },
+    {
+      "code": "it",
+      "label": "IT",
+      "name": "Italiano"
+    },
+    {
+      "code": "pt",
+      "label": "PT",
+      "name": "Português"
+    },
+    {
+      "code": "fr",
+      "label": "FR",
+      "name": "Français"
+    },
+    {
+      "code": "de",
+      "label": "DE",
+      "name": "Deutsch"
+    },
+    {
+      "code": "pl",
+      "label": "PL",
+      "name": "Polski"
+    },
+    {
+      "code": "ru",
+      "label": "RU",
+      "name": "Русский"
     }
   ],
   "default_language": "en",
@@ -21,17 +51,13 @@
     "notes": "https://github.com/MondMachine/LastBands-Releases/releases/latest"
   },
   "nav": [
-    "new",
     "champions",
     "maps",
     "community",
-    "modes"
+    "modes",
+    "new"
   ],
   "footer_links": [
-    {
-      "key": "release_notes",
-      "href": "https://github.com/MondMachine/LastBands-Releases/releases/latest"
-    },
     {
       "key": "studio_site",
       "href": "https://mondmachine.github.io/"
@@ -78,16 +104,366 @@
         "range"
       ]
     },
-    "video_width": 960,
+    "video_width": 1280,
     "video_fps": 24,
     "video_crf": 30,
     "editor_loading_art": "Map Editor",
-    "editor_screenshots_dir": "Art/Screenshots/MapEditor"
+    "editor_screenshots_dir": "Art/Screenshots/MapEditor",
+    "hero_art": "assets/ui/T_MainMenu.png",
+    "hero_lightning": "assets/ui/main_menu_lightning.png",
+    "hero_width": 1920,
+    "font": "LB_ASSETS/Font/Audiowide.ttf",
+    "font_range": "U+0020-024F",
+    "clip_dir": "assets/champions/clips",
+    "hero_depth": {
+      "width": 480,
+      "blur": 7,
+      "ground": [
+        0.62,
+        0.55
+      ],
+      "layers": [
+        {
+          "depth": 0.5,
+          "points": [
+            [
+              165,
+              330
+            ],
+            [
+              230,
+              270
+            ],
+            [
+              290,
+              190
+            ],
+            [
+              340,
+              155
+            ],
+            [
+              430,
+              150
+            ],
+            [
+              445,
+              90
+            ],
+            [
+              500,
+              80
+            ],
+            [
+              540,
+              95
+            ],
+            [
+              600,
+              120
+            ],
+            [
+              640,
+              130
+            ],
+            [
+              640,
+              640
+            ],
+            [
+              250,
+              640
+            ],
+            [
+              250,
+              450
+            ],
+            [
+              330,
+              360
+            ],
+            [
+              230,
+              410
+            ],
+            [
+              170,
+              370
+            ]
+          ]
+        },
+        {
+          "depth": 0.7,
+          "points": [
+            [
+              815,
+              130
+            ],
+            [
+              900,
+              130
+            ],
+            [
+              905,
+              230
+            ],
+            [
+              975,
+              245
+            ],
+            [
+              985,
+              350
+            ],
+            [
+              1125,
+              490
+            ],
+            [
+              1090,
+              555
+            ],
+            [
+              1010,
+              500
+            ],
+            [
+              950,
+              440
+            ],
+            [
+              1030,
+              600
+            ],
+            [
+              1010,
+              675
+            ],
+            [
+              800,
+              675
+            ],
+            [
+              780,
+              250
+            ]
+          ]
+        },
+        {
+          "depth": 1.0,
+          "points": [
+            [
+              628,
+              75
+            ],
+            [
+              720,
+              75
+            ],
+            [
+              722,
+              195
+            ],
+            [
+              800,
+              215
+            ],
+            [
+              840,
+              370
+            ],
+            [
+              835,
+              470
+            ],
+            [
+              790,
+              490
+            ],
+            [
+              850,
+              580
+            ],
+            [
+              830,
+              615
+            ],
+            [
+              780,
+              580
+            ],
+            [
+              840,
+              675
+            ],
+            [
+              440,
+              675
+            ],
+            [
+              480,
+              560
+            ],
+            [
+              570,
+              460
+            ],
+            [
+              485,
+              385
+            ],
+            [
+              490,
+              325
+            ],
+            [
+              540,
+              300
+            ],
+            [
+              545,
+              235
+            ],
+            [
+              640,
+              185
+            ]
+          ]
+        }
+      ]
+    },
+    "hero_points_width": 1200,
+    "ability_dir": "assets/ui/abilities",
+    "ability_keys": [
+      "Q",
+      "E",
+      "F",
+      "R"
+    ],
+    "icon_width": 128,
+    "icon_trim": 0.05,
+    "icon_levels": [
+      118,
+      235
+    ],
+    "icon_color": "#e4e4e1",
+    "mode_dir": "LB_GAMES/modes",
+    "mode_fallback": "deathmatch",
+    "ranked_rules": "data/ranked.json",
+    "film_dir": "assets/modes",
+    "rank_dir": "assets/ranks",
+    "lineup": {
+      "video": "assets/lineup/champions.mp4",
+      "poster": "assets/lineup/champions.webp"
+    },
+    "news_dir": "assets/news"
   },
   "stat_max": 4,
-  "motion": {
-    "scramble_glyphs": "☢01#%&/\\<>*+=",
-    "scramble_ms": 900,
-    "lock_interval_ms": 2600
+  "default_champion": "Eccho",
+  "hero": {
+    "shift": [
+      0.012,
+      0.008
+    ],
+    "scroll": 0.05,
+    "zoom": 1.05,
+    "smoke": 0.012,
+    "max_pixel_ratio": 1.5,
+    "shader": "shaders/menu_storm.frag",
+    "anchor": [
+      0.58,
+      0.2
+    ],
+    "follow": 0.06
+  },
+  "news": [
+    {
+      "wipe": [
+        "assets/news/champion_standard.webp",
+        "assets/news/champion_ultra.webp"
+      ],
+      "labels": [
+        "Epic",
+        "Ultra"
+      ]
+    },
+    {
+      "wipe": [
+        "assets/news/graphics_low.webp",
+        "assets/news/graphics_epic.webp"
+      ],
+      "labels": [
+        "Low",
+        "Epic"
+      ]
+    },
+    {
+      "aim": "assets/modes/teamdeathmatch.mp4",
+      "poster": "assets/modes/teamdeathmatch.webp"
+    },
+    {
+      "video": "assets/news/console.mp4",
+      "poster": "assets/news/console.webp"
+    },
+    {
+      "video": "assets/maps/robot_factory.mp4",
+      "poster": "assets/maps/robot_factory.webp"
+    },
+    {
+      "video": "assets/news/draft.mp4",
+      "poster": "assets/news/draft.webp"
+    }
+  ],
+  "crosshairs": [
+    {
+      "color": "#ffffff",
+      "length": 9,
+      "thickness": 2,
+      "gap": 4,
+      "outline": 1,
+      "dot": true,
+      "t": false
+    },
+    {
+      "color": "#62ff6e",
+      "length": 14,
+      "thickness": 3,
+      "gap": 8,
+      "outline": 1,
+      "dot": false,
+      "t": false
+    },
+    {
+      "color": "#00e5ff",
+      "length": 0,
+      "thickness": 7,
+      "gap": 0,
+      "outline": 2,
+      "dot": true,
+      "t": false
+    },
+    {
+      "color": "#ff4040",
+      "length": 18,
+      "thickness": 2,
+      "gap": 6,
+      "outline": 1,
+      "dot": true,
+      "t": true
+    },
+    {
+      "color": "#ffd84a",
+      "length": 6,
+      "thickness": 5,
+      "gap": 10,
+      "outline": 2,
+      "dot": true,
+      "t": false
+    }
+  ],
+  "crosshair_shot": {
+    "gap": 14,
+    "seconds": 0.25,
+    "scale": 1.5
   }
 }

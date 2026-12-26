@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "title": "{game}",
+    "description": "{game}, un hero shooter 5v5 gratuit pour Windows par {studio}."
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "nav_label": "Sections",
+    "language_label": "Langue",
+    "lead": "Un hero shooter 5v5 gratuit pour Windows. Choisissez l'un des douze champions et battez-vous sur des cartes en ruine où les murs cèdent et les voitures abandonnées explosent.",
+    "cta": "Télécharger gratuitement",
+    "release_notes": "Lire toutes les notes de version",
+    "studio_label": "{game} est un jeu de {studio}",
+    "collab_label": "créé avec L Studios",
+    "map_alt": "Illustration de l'écran de chargement de {name}",
+    "community_lead": "L'éditeur de cartes personnalisées est fourni avec le jeu. Construisez avec des blocs, des objets et des éléments destructibles, peignez-les avec les textures du jeu, choisissez le mode, le ciel et la musique, puis testez la carte et publiez-la pour les autres.",
+    "editor_loading": "L'éditeur a aussi son propre écran de chargement.",
+    "editor_shot_alt": "Capture de l'éditeur de cartes {name}",
+    "studio_site": "Le studio {studio}",
+    "requirements": "Nécessite Windows 10 ou 11 en 64 bits. Le launcher garde le jeu à jour.",
+    "pick_label": "Choisissez un champion",
+    "abilities": "Capacités",
+    "github": "GitHub",
+    "champion_stats": {
+      "health": "Vie",
+      "damage": "Dégâts",
+      "speed": "Vitesse",
+      "range": "Portée"
+    },
+    "download": "Télécharger",
+    "closing": "Choisissez le vôtre et lancez-vous"
+  },
+  "sections": {
+    "new": {
+      "nav": "Nouveautés",
+      "title": "Nouveautés de la {version}"
+    },
+    "champions": {
+      "nav": "Champions",
+      "title": "Champions"
+    },
+    "maps": {
+      "nav": "Cartes",
+      "title": "Cartes"
+    },
+    "community": {
+      "nav": "Communauté",
+      "title": "Créez vos propres cartes"
+    },
+    "modes": {
+      "nav": "Modes",
+      "title": "Modes de jeu"
+    }
+  },
+  "features": [
+    {
+      "title": "Champions",
+      "text": "Nous avons refait les douze, avec de nouveaux modèles, animations, portraits, sons et effets. Si votre PC tient le coup, il existe des modèles de champions plus détaillés avec des textures 4K."
+    },
+    {
+      "title": "Graphismes",
+      "text": "Nous avons ajouté l'upscaling, le TAA, le MSAA 4x et le filtrage anisotrope, et des réglages séparés pour le détail des textures et des modèles."
+    },
+    {
+      "title": "Viseur",
+      "text": "Vous pouvez maintenant modifier votre viseur et le partager avec un code. Déplacez-le sur la vidéo et cliquez pour en essayer un autre."
+    },
+    {
+      "title": "Console",
+      "text": "Appuyez sur la touche à gauche du 1 pour changer n'importe quel réglage en le tapant."
+    },
+    {
+      "title": "Écrans de chargement",
+      "text": "Chaque carte a sa propre scène de BD animée pendant le chargement."
+    },
+    {
+      "title": "Jouer ensemble",
+      "text": "Créez une partie sur votre réseau local, gravissez six rangs et choisissez votre skin avant le match."
+    }
+  ],
+  "content": {
+    "champions": {
+      "Eyesteel": {
+        "role": "Tireur grimpeur",
+        "description": "Œil mécanique sur des pattes en lames. Il grimpe aux murs, se balance sur ses toiles et tire de loin.",
+        "abilities": {
+          "ReflectShield": "Tisse devant lui une toile qui renvoie les attaques à leur auteur, jusqu'à ce qu'elle cède.",
+          "WebSwing": "Colle un fil à un mur ou au plafond et se balance.",
+          "WebShot": "Tire un filet qui blesse et ralentit celui qu'il attrape.",
+          "WebBurst": "Lance des toiles tout autour et étourdit ceux qui sont près."
+        }
+      },
+      "Octoslash": {
+        "role": "Prédateur à tentacules",
+        "description": "Alien aux tentacules épineux. Il attire ses ennemis ou leur saute dessus, frappe fort de près et broie tout le monde autour de lui.",
+        "abilities": {
+          "HeadTentacle": "Se plante un tentacule dans la tête : il y perd un peu de vie et devient plus rapide.",
+          "StarLeap": "Bondit en arc et retombe sur l'ennemi de son choix.",
+          "TentaclePull": "Attrape un ennemi de loin et le traîne jusqu'à lui.",
+          "TentacleCrush": "Retient et broie tous ceux qui l'entourent."
+        }
+      },
+      "Tankor-RT20": {
+        "role": "Tank",
+        "description": "Forteresse ambulante. Il se replie en char, protège son équipe avec des boucliers et brûle tout devant lui.",
+        "abilities": {
+          "TankForm": "Se replie en char rapide, puis redevient robot.",
+          "FireGrenade": "Lance une grenade qui met le feu au sol.",
+          "TeamShield": "Pose un bouclier sur lui et sur les alliés proches.",
+          "ChestRay": "Ouvre sa poitrine et brûle tout ce qui est devant lui."
+        }
+      },
+      "Magnimus": {
+        "role": "Titan de lave",
+        "description": "Titan de lave colossal. Lent et presque indestructible : poings brûlants, lave et sbires dont il se nourrit.",
+        "abilities": {
+          "SummonMinions": "Fait surgir des sbires de lave qui se battent pour lui.",
+          "LavaVomit": "Crache une lave qui brûle et ralentit.",
+          "AbsorbMinions": "Absorbe ses sbires et se soigne avec eux.",
+          "Eruption": "Frappe le sol et la lave jaillit autour de lui."
+        }
+      },
+      "Ryzer": {
+        "role": "Tireur à énergie",
+        "description": "Armure blanche et dorée pleine d'énergie. Son bras droit devient un canon, il vole avec ses propulseurs et envoie des hologrammes devant lui.",
+        "abilities": {
+          "PowerRay": "Un rayon épais qui traverse tous les ennemis jusqu'au premier mur et les repousse.",
+          "Holograms": "Envoie des copies de lui faites de lumière, qui tirent aussi.",
+          "Thrusters": "Vole tant qu'il lui reste de l'énergie.",
+          "SuperSpeed": "Court plus vite que tout le monde pendant un moment."
+        }
+      },
+      "Trasher": {
+        "role": "Harceleur toxique",
+        "description": "Un chiffon ricanant plein de mouches toxiques. Il flotte, empoisonne de loin et lâche son essaim sur vous.",
+        "abilities": {
+          "FlyFloat": "Ses mouches le soulèvent du sol.",
+          "FlyStorm": "Un nuage de mouches tourne autour de lui et empoisonne ceux qui s'approchent.",
+          "PoisonBomb": "Lance un sac de poison qui éclate là où il tombe.",
+          "HuntingFlies": "Lâche son essaim sur un ennemi et le poursuit jusque derrière les murs."
+        }
+      },
+      "Eccho": {
+        "role": "Éclaireur à drones",
+        "description": "Soldat de reconnaissance en armure avec un jetpack sonique. Il paralyse de loin et laisse ses drones chasser.",
+        "abilities": {
+          "SonicJet": "Décolle et vole quelques secondes.",
+          "ParalysisRay": "Un rayon qui empêche celui qu'il touche de bouger.",
+          "HunterDrone": "Lâche un drone qui cherche les ennemis et tire tout seul.",
+          "Drone": "Pilote lui-même un drone armé et montre à son équipe où sont les ennemis."
+        }
+      },
+      "Firenight": {
+        "role": "Pistolero mutant",
+        "description": "Mutant russe hérissé de pointes. Il échange ses deux canons contre un fusil à pompe, lâche des spores qui ralentissent, vole et se blinde.",
+        "abilities": {
+          "WeaponSwap": "Échange ses deux canons contre un fusil à pompe, et inversement.",
+          "SpikeRing": "Tire des pointes dans toutes les directions, qui blessent et ralentissent.",
+          "Flight": "Ouvre ses ailes et vole.",
+          "Armor": "Sa peau devient du métal : rien ne le blesse, il marche moins vite et se soigne à chaque élimination."
+        }
+      },
+      "Dolliewoo": {
+        "role": "Bagarreuse / soutien",
+        "description": "Démone de chair. Elle se soigne à chaque coup de poing, maudit ceux qu'elle regarde, lance son propre poing et avale tout le monde autour d'elle.",
+        "abilities": {
+          "ExplosiveFist": "Son poing s'envole, explose et revient à son bras.",
+          "StunPunch": "Un coup de poing qui étourdit tous ceux qui sont devant elle.",
+          "ShareLife": "Donne une partie de sa vie à un allié blessé.",
+          "Devour": "Avale tous ceux qui l'entourent et les recrache étourdis."
+        }
+      },
+      "Obstricrops": {
+        "role": "Bagarreur toxique",
+        "description": "Deux chasseurs fusionnés en un seul corps. Ses griffes empoisonnent, sa charge étourdit et il aveugle un ennemi ; à sa mort, l'un des deux se relève.",
+        "abilities": {
+          "ClawDash": "Charge avec ses griffes et étourdit l'ennemi qu'il percute.",
+          "PoisonThorn": "Tire une épine qui empoisonne celui qu'elle touche.",
+          "Blindness": "Crache une encre noire qui aveugle un ennemi.",
+          "Regenerate": "Récupère une partie de sa vie."
+        }
+      },
+      "Ronan": {
+        "role": "Duelliste sanglant",
+        "description": "Chasseur de primes à moitié squelette. Il lance des dagues qui font saigner, s'approche avec une dague électrique et devient fou furieux.",
+        "abilities": {
+          "Dash": "Une ruée très rapide, pour entrer ou pour s'échapper.",
+          "HighJump": "Pendant quelques secondes, il saute beaucoup plus haut.",
+          "ElectricDagger": "Range ses dagues de lancer et en sort une électrique pour le corps à corps.",
+          "Berserk": "Perd la tête : il frappe plus fort, encaisse plus et court plus vite."
+        }
+      },
+      "MadamFreak": {
+        "role": "Mage",
+        "description": "Vieille sorcière borgne en fauteuil roulant. Elle maudit ceux qu'elle fixe, ouvre des portails pour son équipe, hypnotise et fait surgir des champs de pointes.",
+        "abilities": {
+          "Portal": "Ouvre un portail et le traverse avec les alliés à ses côtés.",
+          "Turbo": "Son fauteuil roulant fait des étincelles et va plus vite.",
+          "Hypnosis": "Fixe un ennemi et l'endort jusqu'à ce que quelqu'un le frappe.",
+          "SpikeZone": "Des pointes sortent du sol ; ceux qui ont peu de vie y meurent."
+        }
+      }
+    },
+    "maps": {
+      "Alien Base": {
+        "name": "Base extraterrestre",
+        "description": "Ruines d'une ville de lave sous un organisme extraterrestre géant : deux rivières de lave avec des ponts, des immeubles éventrés et des vaisseaux en vol stationnaire."
+      },
+      "Dead Mall": {
+        "name": "Centre commercial mort",
+        "description": "Centre commercial en ruine sous une verrière brisée : deux étages de boutiques pillées, des escalators, une fontaine d'eau verte et des portes de service en acier à abattre. Les bidons d'essence explosent et le feu suit les traînées. Derrière, un parking effondré plein de voitures qui explosent."
+      },
+      "Military Base": {
+        "name": "Base militaire",
+        "description": "Base du désert derrière des murs en béton : hangars avec des chars, héliport et dépôt de carburant. En dessous, un tunnel de véhicules blindés, des portes blindées et le centre de commandement où sont retenus les survivants. C'est la carte du mode Sauvetage."
+      },
+      "Training Grounds": {
+        "name": "Terrain d'entraînement",
+        "description": "Petite cour entourée de murs, pour des essais rapides."
+      },
+      "Reactor": {
+        "name": "Réacteur",
+        "description": "Fosse d'un réacteur nucléaire abandonné : une cuve rouillée au centre, des murs cassables, des barils toxiques, des tunnels et une salle de refroidissement en dessous. Cassez le sol fissuré pour y descendre."
+      },
+      "Robot Factory": {
+        "name": "Usine de robots",
+        "description": "Hall d'assemblage abandonné : des robots pendus aux grues, d'autres qui rouillent au sol, des convoyeurs, des passerelles et des tunnels derrière des portes en acier jaune."
+      }
+    },
+    "modes": {
+      "Rescue": {
+        "name": "Sauvetage",
+        "description": "Deux équipes de cinq. L'une fait sortir les survivants de la base, l'autre les y retient.",
+        "steps": [
+          {
+            "title": "Trouvez-les",
+            "text": "Les survivants sont dans la base. Restez un instant à côté de l'un d'eux et il vous suivra."
+          },
+          {
+            "title": "Faites-les sortir",
+            "text": "Menez-les à la surface avec votre équipe autour de vous. Si vous tombez, ils restent sur place."
+          },
+          {
+            "title": "Rejoignez l'extraction",
+            "text": "Amenez-en au moins la moitié dans la zone et la manche est à vous."
+          },
+          {
+            "title": "Ou empêchez-le",
+            "text": "En défense, retenez-les à l'intérieur jusqu'à la fin des {round_time} secondes."
+          }
+        ],
+        "note": "La première équipe à remporter {win_rounds} manches gagne la partie, et on change de camp après la manche {swap_after}. Si vous mourez, vous êtes éliminé jusqu'à la manche suivante."
+      },
+      "Team Deathmatch": {
+        "name": "Match à mort par équipe",
+        "description": "Deux équipes de cinq et aucune trêve : chaque élimination compte.",
+        "steps": [
+          {
+            "title": "Cinq contre cinq",
+            "text": "Chaque ennemi éliminé rapporte un point à votre équipe."
+          },
+          {
+            "title": "De retour aussitôt",
+            "text": "Si vous tombez, vous revenez à votre base en {respawn_time} secondes."
+          },
+          {
+            "title": "La première à {score_to_win}",
+            "text": "L'équipe qui y arrive avant l'autre l'emporte."
+          }
+        ]
+      }
+    }
+  },
+  "ranked": {
+    "title": "Classé",
+    "text": "Six rangs, de Scrap à Top Global. Les cinq premiers ont trois divisions chacun.",
+    "rules": "Jouez {placement_matches} matchs et vos victoires décident de votre premier rang. Une victoire donne {win_points} points et une défaite en retire {loss_points}. Tous les {points_per_division} points, vous montez d'une division. Après une montée, vos {protection_losses} défaites suivantes ne vous font pas descendre.",
+    "note": "Les parties classées se jouent sur un serveur local, avec au moins une personne dans l'équipe adverse. Quitter la partie compte comme une défaite."
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "title": "{game}",
+    "description": "{game}, ein kostenloser 5v5-Hero-Shooter für Windows von {studio}."
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "nav_label": "Abschnitte",
+    "language_label": "Sprache",
+    "lead": "Ein kostenloser 5v5-Hero-Shooter für Windows. Wähle einen von zwölf Champions und kämpfe auf zerstörten Karten, auf denen Wände brechen und Autowracks explodieren.",
+    "cta": "Kostenlos herunterladen",
+    "release_notes": "Die vollständigen Versionshinweise lesen",
+    "studio_label": "{game} ist ein Spiel von {studio}",
+    "collab_label": "zusammen mit L Studios",
+    "map_alt": "Ladebildschirm von {name}",
+    "community_lead": "Der Editor für eigene Karten ist im Spiel enthalten. Baue mit Blöcken, Objekten und zerstörbaren Teilen, bemale sie mit den Texturen des Spiels, wähle Modus, Himmel und Musik, teste die Karte und veröffentliche sie für alle anderen.",
+    "editor_loading": "Auch der Editor hat seinen eigenen Ladebildschirm.",
+    "editor_shot_alt": "Screenshot des Karteneditors {name}",
+    "studio_site": "Studio {studio}",
+    "requirements": "Benötigt Windows 10 oder 11 mit 64 Bit. Der Launcher hält das Spiel aktuell.",
+    "pick_label": "Wähle einen Champion",
+    "abilities": "Fähigkeiten",
+    "github": "GitHub",
+    "champion_stats": {
+      "health": "Leben",
+      "damage": "Schaden",
+      "speed": "Tempo",
+      "range": "Reichweite"
+    },
+    "download": "Herunterladen",
+    "closing": "Wähle deinen Champion und leg los"
+  },
+  "sections": {
+    "new": {
+      "nav": "Neues",
+      "title": "Neu in {version}"
+    },
+    "champions": {
+      "nav": "Champions",
+      "title": "Champions"
+    },
+    "maps": {
+      "nav": "Karten",
+      "title": "Karten"
+    },
+    "community": {
+      "nav": "Community",
+      "title": "Baue deine eigenen Karten"
+    },
+    "modes": {
+      "nav": "Modi",
+      "title": "Spielmodi"
+    }
+  },
+  "features": [
+    {
+      "title": "Champions",
+      "text": "Wir haben alle zwölf überarbeitet, mit neuen Modellen, Animationen, Porträts, Sounds und Effekten. Wenn dein PC es schafft, gibt es detailliertere Champion-Modelle mit 4K-Texturen."
+    },
+    {
+      "title": "Grafik",
+      "text": "Neu sind Upscaling, TAA, MSAA 4x und anisotrope Filterung sowie getrennte Einstellungen für Textur- und Modelldetails."
+    },
+    {
+      "title": "Fadenkreuz",
+      "text": "Du kannst dein Fadenkreuz jetzt bearbeiten und per Code teilen. Bewege es über das Video und klicke, um ein anderes zu testen."
+    },
+    {
+      "title": "Konsole",
+      "text": "Drücke die Taste links neben der 1, um jede Einstellung per Eingabe zu ändern."
+    },
+    {
+      "title": "Ladebildschirme",
+      "text": "Jede Karte zeigt beim Laden ihre eigene animierte Comicszene."
+    },
+    {
+      "title": "Zusammen spielen",
+      "text": "Starte ein Spiel in deinem lokalen Netzwerk, steige durch sechs Ränge auf und wähle vor dem Match deinen Skin."
+    }
+  ],
+  "content": {
+    "champions": {
+      "Eyesteel": {
+        "role": "Kletternder Schütze",
+        "description": "Mechanisches Auge auf Klingenbeinen. Klettert Wände hoch, schwingt an Netzen und schießt aus der Ferne.",
+        "abilities": {
+          "ReflectShield": "Spinnt ein Netz vor sich, das Angriffe zum Schützen zurückwirft, bis es reißt.",
+          "WebSwing": "Heftet einen Faden an Wand oder Decke und schwingt daran.",
+          "WebShot": "Schießt ein Netz, das den Gefangenen verletzt und verlangsamt.",
+          "WebBurst": "Wirft Netze in alle Richtungen und betäubt alle in der Nähe."
+        }
+      },
+      "Octoslash": {
+        "role": "Tentakelräuber",
+        "description": "Alien mit dornigen Tentakeln. Zieht Gegner heran oder springt sie an, schlägt aus der Nähe hart zu und zerquetscht alle um sich herum.",
+        "abilities": {
+          "HeadTentacle": "Rammt sich einen Tentakel in den Kopf: Das kostet etwas Leben und macht ihn schneller.",
+          "StarLeap": "Springt im Bogen und landet auf dem gewählten Gegner.",
+          "TentaclePull": "Packt einen Gegner aus der Ferne und zieht ihn zu sich.",
+          "TentacleCrush": "Hält alle um sich herum fest und zerquetscht sie."
+        }
+      },
+      "Tankor-RT20": {
+        "role": "Tank",
+        "description": "Wandelnde Festung. Faltet sich zum Panzer, schützt das Team mit Schilden und verbrennt alles vor sich.",
+        "abilities": {
+          "TankForm": "Faltet sich zu einem schnellen Panzer und wieder zum Roboter.",
+          "FireGrenade": "Wirft eine Granate, die den Boden in Brand setzt.",
+          "TeamShield": "Gibt sich und allen Verbündeten in der Nähe einen Schild.",
+          "ChestRay": "Öffnet die Brust und verbrennt alles vor sich."
+        }
+      },
+      "Magnimus": {
+        "role": "Lavatitan",
+        "description": "Riesiger Lavatitan. Langsam und fast unzerstörbar: brennende Fäuste, Lava und Diener, von denen er sich ernährt.",
+        "abilities": {
+          "SummonMinions": "Lässt Lavadiener aufstehen, die für ihn kämpfen.",
+          "LavaVomit": "Spuckt Lava, die brennt und verlangsamt.",
+          "AbsorbMinions": "Zieht seine Diener in den Körper zurück und heilt sich damit.",
+          "Eruption": "Schlägt auf den Boden, und rundherum bricht Lava aus."
+        }
+      },
+      "Ryzer": {
+        "role": "Energieschütze",
+        "description": "Weiß-goldene Rüstung voller Energie. Sein rechter Arm wird zur Kanone, er fliegt mit seinen Triebwerken und schickt Hologramme voraus.",
+        "abilities": {
+          "PowerRay": "Ein dicker Strahl, der alle Gegner bis zur ersten Wand durchdringt und zurückstößt.",
+          "Holograms": "Schickt Kopien von sich aus Licht, die ebenfalls schießen.",
+          "Thrusters": "Fliegt, solange seine Energie reicht.",
+          "SuperSpeed": "Läuft eine Zeit lang schneller als alle anderen."
+        }
+      },
+      "Trasher": {
+        "role": "Giftiger Plagegeist",
+        "description": "Ein grinsender Lumpen voller giftiger Fliegen. Schwebt, vergiftet aus der Ferne und hetzt dir seinen Schwarm auf den Hals.",
+        "abilities": {
+          "FlyFloat": "Seine Fliegen heben ihn vom Boden.",
+          "FlyStorm": "Eine Wolke aus Fliegen kreist um ihn und vergiftet jeden, der näher kommt.",
+          "PoisonBomb": "Wirft einen Giftbeutel, der beim Aufprall platzt.",
+          "HuntingFlies": "Hetzt seinen Schwarm auf einen Gegner und jagt ihn auch um Ecken."
+        }
+      },
+      "Eccho": {
+        "role": "Drohnenaufklärer",
+        "description": "Gepanzerter Aufklärer mit Schall-Jetpack. Lähmt aus der Ferne und überlässt seinen Drohnen die Jagd.",
+        "abilities": {
+          "SonicJet": "Hebt ab und fliegt ein paar Sekunden.",
+          "ParalysisRay": "Ein Strahl, der den Getroffenen bewegungsunfähig macht.",
+          "HunterDrone": "Lässt eine Drohne los, die Gegner sucht und von selbst schießt.",
+          "Drone": "Fliegt selbst eine bewaffnete Drohne und zeigt dem Team, wo die Gegner sind."
+        }
+      },
+      "Firenight": {
+        "role": "Mutierter Revolverheld",
+        "description": "Zackiger russischer Mutant. Tauscht seine zwei Kanonen gegen eine Schrotflinte, lässt bremsende Sporen fallen, fliegt und panzert sich.",
+        "abilities": {
+          "WeaponSwap": "Tauscht seine zwei Kanonen gegen eine Schrotflinte und zurück.",
+          "SpikeRing": "Schießt Stacheln in alle Richtungen, die verletzen und verlangsamen.",
+          "Flight": "Öffnet die Flügel und fliegt.",
+          "Armor": "Seine Haut wird zu Metall: Nichts verletzt ihn, er geht langsamer und heilt sich mit jedem Kill."
+        }
+      },
+      "Dolliewoo": {
+        "role": "Schlägerin / Unterstützung",
+        "description": "Dämonin aus Fleisch. Heilt sich mit jedem Schlag, verflucht jeden, den sie ansieht, wirft ihre eigene Faust und verschlingt alle um sich herum.",
+        "abilities": {
+          "ExplosiveFist": "Ihre Faust fliegt davon, explodiert und kehrt an den Arm zurück.",
+          "StunPunch": "Ein Schlag, der alle vor ihr betäubt.",
+          "ShareLife": "Gibt einem verletzten Verbündeten einen Teil ihres Lebens.",
+          "Devour": "Verschlingt alle um sich herum und spuckt sie betäubt wieder aus."
+        }
+      },
+      "Obstricrops": {
+        "role": "Giftiger Schläger",
+        "description": "Zwei Jäger, zu einem Körper verschmolzen. Seine Klauen vergiften, sein Ansturm betäubt und er blendet einen Gegner; stirbt er, steht einer der beiden wieder auf.",
+        "abilities": {
+          "ClawDash": "Stürmt mit den Klauen los und betäubt den Gegner, den er rammt.",
+          "PoisonThorn": "Schießt einen Dorn, der den Getroffenen vergiftet.",
+          "Blindness": "Spuckt schwarze Tinte, die einen Gegner blendet.",
+          "Regenerate": "Stellt einen Teil seines Lebens wieder her."
+        }
+      },
+      "Ronan": {
+        "role": "Blutiger Duellant",
+        "description": "Kopfgeldjäger, halb Skelett. Wirft Dolche, die bluten lassen, kommt mit einem elektrischen näher und verfällt in Raserei.",
+        "abilities": {
+          "Dash": "Ein sehr schneller Vorstoß, gut zum Angreifen oder Entkommen.",
+          "HighJump": "Ein paar Sekunden lang springt er viel höher.",
+          "ElectricDagger": "Steckt die Wurfdolche weg und zieht einen elektrischen für den Nahkampf.",
+          "Berserk": "Verliert die Beherrschung: Er schlägt härter, hält mehr aus und läuft schneller."
+        }
+      },
+      "MadamFreak": {
+        "role": "Magierin",
+        "description": "Alte einäugige Hexe im Rollstuhl. Verflucht jeden, den sie anstarrt, öffnet Portale für ihr Team, hypnotisiert und lässt Stachelfelder wachsen.",
+        "abilities": {
+          "Portal": "Öffnet ein Portal und geht mit den Verbündeten neben ihr hindurch.",
+          "Turbo": "Ihr Rollstuhl sprüht Funken und fährt schneller.",
+          "Hypnosis": "Starrt einen Gegner an und lässt ihn schlafen, bis ihn jemand trifft.",
+          "SpikeZone": "Stacheln kommen aus dem Boden; wer wenig Leben hat, stirbt dort."
+        }
+      }
+    },
+    "maps": {
+      "Alien Base": {
+        "name": "Alienbasis",
+        "description": "Ruinen einer Lavastadt unter einem riesigen Alien-Organismus: zwei Lavaflüsse mit Brücken, ausgehöhlte Gebäude und schwebende Alienschiffe."
+      },
+      "Dead Mall": {
+        "name": "Totes Einkaufszentrum",
+        "description": "Zerstörtes Einkaufszentrum unter einem kaputten Glasdach: zwei Etagen geplünderter Läden, Rolltreppen, ein Brunnen mit grünem Wasser und Stahltüren, die man aufschießen kann. Benzinkanister explodieren und das Feuer läuft an den Spuren entlang. Dahinter ein eingestürztes Parkhaus voller explodierender Autos."
+      },
+      "Military Base": {
+        "name": "Militärbasis",
+        "description": "Wüstenbasis hinter Betonmauern: Hangars mit Panzern, ein Hubschrauberlandeplatz und ein Treibstofflager. Darunter ein Tunnel voller gepanzerter Fahrzeuge, Panzertüren und die Kommandozentrale, in der die Überlebenden festgehalten werden. Die Karte für den Modus Rettung."
+      },
+      "Training Grounds": {
+        "name": "Übungsgelände",
+        "description": "Kleiner ummauerter Hof für schnelle Tests."
+      },
+      "Reactor": {
+        "name": "Reaktor",
+        "description": "Grube eines verlassenen Atomreaktors: ein rostiger Kessel in der Mitte, zerstörbare Wände, Giftfässer, Tunnel und eine Kühlhalle darunter. Zerbrich den rissigen Boden, um hinunterzukommen."
+      },
+      "Robot Factory": {
+        "name": "Roboterfabrik",
+        "description": "Stillgelegte Montagehalle: Roboter hängen an den Kränen, kaputte rosten am Boden, dazu Förderbänder, Laufstege und Tunnel hinter gelben Stahltüren."
+      }
+    },
+    "modes": {
+      "Rescue": {
+        "name": "Rettung",
+        "description": "Zwei Teams zu je fünf. Das eine holt die Überlebenden aus der Basis, das andere hält sie dort fest.",
+        "steps": [
+          {
+            "title": "Finde sie",
+            "text": "Die Überlebenden sind in der Basis. Bleib kurz neben einem stehen, dann folgt er dir."
+          },
+          {
+            "title": "Bring sie raus",
+            "text": "Führe sie mit deinem Team an die Oberfläche. Wenn du fällst, bleiben sie, wo sie sind."
+          },
+          {
+            "title": "Erreiche die Evakuierung",
+            "text": "Bring mindestens die Hälfte in die Zone, und die Runde gehört dir."
+          },
+          {
+            "title": "Oder halte sie auf",
+            "text": "In der Verteidigung hältst du sie drinnen, bis die {round_time} Sekunden um sind."
+          }
+        ],
+        "note": "Das erste Team mit {win_rounds} gewonnenen Runden gewinnt das Match, nach Runde {swap_after} werden die Seiten getauscht. Wenn du stirbst, bist du bis zur nächsten Runde raus."
+      },
+      "Team Deathmatch": {
+        "name": "Team-Deathmatch",
+        "description": "Zwei Teams zu je fünf und keine Pause: Jede Eliminierung zählt.",
+        "steps": [
+          {
+            "title": "Fünf gegen fünf",
+            "text": "Jeder ausgeschaltete Gegner ist ein Punkt für dein Team."
+          },
+          {
+            "title": "Gleich wieder dabei",
+            "text": "Wenn du fällst, bist du in {respawn_time} Sekunden zurück in deiner Basis."
+          },
+          {
+            "title": "Wer zuerst {score_to_win} hat",
+            "text": "Das Team, das es zuerst schafft, gewinnt."
+          }
+        ]
+      }
+    }
+  },
+  "ranked": {
+    "title": "Rangliste",
+    "text": "Sechs Ränge, von Scrap bis Top Global. Die ersten fünf haben je drei Divisionen.",
+    "rules": "Spiele {placement_matches} Matches; deine Siege bestimmen deinen ersten Rang. Ein Sieg bringt {win_points} Punkte, eine Niederlage kostet {loss_points}. Alle {points_per_division} Punkte steigst du eine Division auf. Nach einem Aufstieg können dich die nächsten {protection_losses} Niederlagen nicht zurückwerfen.",
+    "note": "Ranglistenspiele laufen auf einem lokalen Server mit mindestens einem Menschen im anderen Team. Wer das Match verlässt, verliert es."
+  }
+}

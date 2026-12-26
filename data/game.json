@@ -1,4 +1,9 @@
 {
+  "hero": {
+    "image": "assets/hero/menu.webp",
+    "lightning": "assets/hero/lightning.webp",
+    "depth": "assets/hero/depth.webp"
+  },
   "champions": [
     {
       "name": "Eyesteel",
@@ -10,10 +15,34 @@
         "Energy"
       ],
       "abilities": [
-        "Mirror web",
-        "Web swing",
-        "Snare web",
-        "Web cage"
+        {
+          "kind": "ReflectShield",
+          "name": "Mirror web",
+          "icon": "assets/abilities/eyesteel-reflectshield.webp",
+          "video": "assets/champions/clips/eyesteel-reflectshield.mp4",
+          "poster": "assets/champions/clips/eyesteel-reflectshield.webp"
+        },
+        {
+          "kind": "WebSwing",
+          "name": "Web swing",
+          "icon": "assets/abilities/eyesteel-webswing.webp",
+          "video": "assets/champions/clips/eyesteel-webswing.mp4",
+          "poster": "assets/champions/clips/eyesteel-webswing.webp"
+        },
+        {
+          "kind": "WebShot",
+          "name": "Snare web",
+          "icon": "assets/abilities/eyesteel-webshot.webp",
+          "video": "assets/champions/clips/eyesteel-webshot.mp4",
+          "poster": "assets/champions/clips/eyesteel-webshot.webp"
+        },
+        {
+          "kind": "WebBurst",
+          "name": "Web cage",
+          "icon": "assets/abilities/eyesteel-webburst.webp",
+          "video": "assets/champions/clips/eyesteel-webburst.mp4",
+          "poster": "assets/champions/clips/eyesteel-webburst.webp"
+        }
       ],
       "stats": {
         "health": 1,
@@ -32,10 +61,34 @@
         "Dark"
       ],
       "abilities": [
-        "Mind spike",
-        "Predator leap",
-        "Come here",
-        "Crushing embrace"
+        {
+          "kind": "HeadTentacle",
+          "name": "Mind spike",
+          "icon": "assets/abilities/octoslash-headtentacle.webp",
+          "video": "assets/champions/clips/octoslash-headtentacle.mp4",
+          "poster": "assets/champions/clips/octoslash-headtentacle.webp"
+        },
+        {
+          "kind": "StarLeap",
+          "name": "Predator leap",
+          "icon": "assets/abilities/octoslash-starleap.webp",
+          "video": "assets/champions/clips/octoslash-starleap.mp4",
+          "poster": "assets/champions/clips/octoslash-starleap.webp"
+        },
+        {
+          "kind": "TentaclePull",
+          "name": "Come here",
+          "icon": "assets/abilities/octoslash-tentaclepull.webp",
+          "video": "assets/champions/clips/octoslash-tentaclepull.mp4",
+          "poster": "assets/champions/clips/octoslash-tentaclepull.webp"
+        },
+        {
+          "kind": "TentacleCrush",
+          "name": "Crushing embrace",
+          "icon": "assets/abilities/octoslash-tentaclecrush.webp",
+          "video": "assets/champions/clips/octoslash-tentaclecrush.mp4",
+          "poster": "assets/champions/clips/octoslash-tentaclecrush.webp"
+        }
       ],
       "stats": {
         "health": 2,
@@ -55,10 +108,34 @@
         "Energy"
       ],
       "abilities": [
-        "Tank form",
-        "Fire grenade",
-        "Team shield",
-        "Chest ray"
+        {
+          "kind": "TankForm",
+          "name": "Tank form",
+          "icon": "assets/abilities/tankorrt20-tankform.webp",
+          "video": "assets/champions/clips/tankorrt20-tankform.mp4",
+          "poster": "assets/champions/clips/tankorrt20-tankform.webp"
+        },
+        {
+          "kind": "FireGrenade",
+          "name": "Fire grenade",
+          "icon": "assets/abilities/tankorrt20-firegrenade.webp",
+          "video": "assets/champions/clips/tankorrt20-firegrenade.mp4",
+          "poster": "assets/champions/clips/tankorrt20-firegrenade.webp"
+        },
+        {
+          "kind": "TeamShield",
+          "name": "Team shield",
+          "icon": "assets/abilities/tankorrt20-teamshield.webp",
+          "video": "assets/champions/clips/tankorrt20-teamshield.mp4",
+          "poster": "assets/champions/clips/tankorrt20-teamshield.webp"
+        },
+        {
+          "kind": "ChestRay",
+          "name": "Chest ray",
+          "icon": "assets/abilities/tankorrt20-chestray.webp",
+          "video": "assets/champions/clips/tankorrt20-chestray.mp4",
+          "poster": "assets/champions/clips/tankorrt20-chestray.webp"
+        }
       ],
       "stats": {
         "health": 3,
@@ -78,10 +155,34 @@
         "Ground"
       ],
       "abilities": [
-        "Lava minions",
-        "Lava vomit",
-        "Absorb minions",
-        "Eruption"
+        {
+          "kind": "SummonMinions",
+          "name": "Lava minions",
+          "icon": "assets/abilities/magnimus-summonminions.webp",
+          "video": "assets/champions/clips/magnimus-summonminions.mp4",
+          "poster": "assets/champions/clips/magnimus-summonminions.webp"
+        },
+        {
+          "kind": "LavaVomit",
+          "name": "Lava vomit",
+          "icon": "assets/abilities/magnimus-lavavomit.webp",
+          "video": "assets/champions/clips/magnimus-lavavomit.mp4",
+          "poster": "assets/champions/clips/magnimus-lavavomit.webp"
+        },
+        {
+          "kind": "AbsorbMinions",
+          "name": "Absorb minions",
+          "icon": "assets/abilities/magnimus-absorbminions.webp",
+          "video": "assets/champions/clips/magnimus-absorbminions.mp4",
+          "poster": "assets/champions/clips/magnimus-absorbminions.webp"
+        },
+        {
+          "kind": "Eruption",
+          "name": "Eruption",
+          "icon": "assets/abilities/magnimus-eruption.webp",
+          "video": "assets/champions/clips/magnimus-eruption.mp4",
+          "poster": "assets/champions/clips/magnimus-eruption.webp"
+        }
       ],
       "stats": {
         "health": 3,
@@ -101,10 +202,34 @@
         "Energy"
       ],
       "abilities": [
-        "Power ray",
-        "Holograms",
-        "Thrusters",
-        "Super speed"
+        {
+          "kind": "PowerRay",
+          "name": "Power ray",
+          "icon": "assets/abilities/ryzer-powerray.webp",
+          "video": "assets/champions/clips/ryzer-powerray.mp4",
+          "poster": "assets/champions/clips/ryzer-powerray.webp"
+        },
+        {
+          "kind": "Holograms",
+          "name": "Holograms",
+          "icon": "assets/abilities/ryzer-holograms.webp",
+          "video": "assets/champions/clips/ryzer-holograms.mp4",
+          "poster": "assets/champions/clips/ryzer-holograms.webp"
+        },
+        {
+          "kind": "Thrusters",
+          "name": "Thrusters",
+          "icon": "assets/abilities/ryzer-thrusters.webp",
+          "video": "assets/champions/clips/ryzer-thrusters.mp4",
+          "poster": "assets/champions/clips/ryzer-thrusters.webp"
+        },
+        {
+          "kind": "SuperSpeed",
+          "name": "Super speed",
+          "icon": "assets/abilities/ryzer-superspeed.webp",
+          "video": "assets/champions/clips/ryzer-superspeed.mp4",
+          "poster": "assets/champions/clips/ryzer-superspeed.webp"
+        }
       ],
       "stats": {
         "health": 1,
@@ -123,10 +248,34 @@
         "Toxic"
       ],
       "abilities": [
-        "Carried by flies",
-        "Fly storm",
-        "Poison bomb",
-        "Hunting swarm"
+        {
+          "kind": "FlyFloat",
+          "name": "Carried by flies",
+          "icon": "assets/abilities/trasher-flyfloat.webp",
+          "video": "assets/champions/clips/trasher-flyfloat.mp4",
+          "poster": "assets/champions/clips/trasher-flyfloat.webp"
+        },
+        {
+          "kind": "FlyStorm",
+          "name": "Fly storm",
+          "icon": "assets/abilities/trasher-flystorm.webp",
+          "video": "assets/champions/clips/trasher-flystorm.mp4",
+          "poster": "assets/champions/clips/trasher-flystorm.webp"
+        },
+        {
+          "kind": "PoisonBomb",
+          "name": "Poison bomb",
+          "icon": "assets/abilities/trasher-poisonbomb.webp",
+          "video": "assets/champions/clips/trasher-poisonbomb.mp4",
+          "poster": "assets/champions/clips/trasher-poisonbomb.webp"
+        },
+        {
+          "kind": "HuntingFlies",
+          "name": "Hunting swarm",
+          "icon": "assets/abilities/trasher-huntingflies.webp",
+          "video": "assets/champions/clips/trasher-huntingflies.mp4",
+          "poster": "assets/champions/clips/trasher-huntingflies.webp"
+        }
       ],
       "stats": {
         "health": 1,
@@ -146,10 +295,34 @@
         "Energy"
       ],
       "abilities": [
-        "Sonic jetpack",
-        "Paralyzing ray",
-        "Hunter drone",
-        "Piloted drone"
+        {
+          "kind": "SonicJet",
+          "name": "Sonic jetpack",
+          "icon": "assets/abilities/eccho-sonicjet.webp",
+          "video": "assets/champions/clips/eccho-sonicjet.mp4",
+          "poster": "assets/champions/clips/eccho-sonicjet.webp"
+        },
+        {
+          "kind": "ParalysisRay",
+          "name": "Paralyzing ray",
+          "icon": "assets/abilities/eccho-paralysisray.webp",
+          "video": "assets/champions/clips/eccho-paralysisray.mp4",
+          "poster": "assets/champions/clips/eccho-paralysisray.webp"
+        },
+        {
+          "kind": "HunterDrone",
+          "name": "Hunter drone",
+          "icon": "assets/abilities/eccho-hunterdrone.webp",
+          "video": "assets/champions/clips/eccho-hunterdrone.mp4",
+          "poster": "assets/champions/clips/eccho-hunterdrone.webp"
+        },
+        {
+          "kind": "Drone",
+          "name": "Piloted drone",
+          "icon": "assets/abilities/eccho-drone.webp",
+          "video": "assets/champions/clips/eccho-drone.mp4",
+          "poster": "assets/champions/clips/eccho-drone.webp"
+        }
       ],
       "stats": {
         "health": 2,
@@ -168,10 +341,34 @@
         "Dark"
       ],
       "abilities": [
-        "Swap guns",
-        "Spike ring",
-        "Flight",
-        "Iron hide"
+        {
+          "kind": "WeaponSwap",
+          "name": "Swap guns",
+          "icon": "assets/abilities/firenight-weaponswap.webp",
+          "video": "assets/champions/clips/firenight-weaponswap.mp4",
+          "poster": "assets/champions/clips/firenight-weaponswap.webp"
+        },
+        {
+          "kind": "SpikeRing",
+          "name": "Spike ring",
+          "icon": "assets/abilities/firenight-spikering.webp",
+          "video": "assets/champions/clips/firenight-spikering.mp4",
+          "poster": "assets/champions/clips/firenight-spikering.webp"
+        },
+        {
+          "kind": "Flight",
+          "name": "Flight",
+          "icon": "assets/abilities/firenight-flight.webp",
+          "video": "assets/champions/clips/firenight-flight.mp4",
+          "poster": "assets/champions/clips/firenight-flight.webp"
+        },
+        {
+          "kind": "Armor",
+          "name": "Iron hide",
+          "icon": "assets/abilities/firenight-armor.webp",
+          "video": "assets/champions/clips/firenight-armor.mp4",
+          "poster": "assets/champions/clips/firenight-armor.webp"
+        }
       ],
       "stats": {
         "health": 2,
@@ -190,10 +387,34 @@
         "Dark"
       ],
       "abilities": [
-        "Explosive fist",
-        "Stun punch",
-        "Share life",
-        "Devour"
+        {
+          "kind": "ExplosiveFist",
+          "name": "Explosive fist",
+          "icon": "assets/abilities/dolliewoo-explosivefist.webp",
+          "video": "assets/champions/clips/dolliewoo-explosivefist.mp4",
+          "poster": "assets/champions/clips/dolliewoo-explosivefist.webp"
+        },
+        {
+          "kind": "StunPunch",
+          "name": "Stun punch",
+          "icon": "assets/abilities/dolliewoo-stunpunch.webp",
+          "video": "assets/champions/clips/dolliewoo-stunpunch.mp4",
+          "poster": "assets/champions/clips/dolliewoo-stunpunch.webp"
+        },
+        {
+          "kind": "ShareLife",
+          "name": "Share life",
+          "icon": "assets/abilities/dolliewoo-sharelife.webp",
+          "video": "assets/champions/clips/dolliewoo-sharelife.mp4",
+          "poster": "assets/champions/clips/dolliewoo-sharelife.webp"
+        },
+        {
+          "kind": "Devour",
+          "name": "Devour",
+          "icon": "assets/abilities/dolliewoo-devour.webp",
+          "video": "assets/champions/clips/dolliewoo-devour.mp4",
+          "poster": "assets/champions/clips/dolliewoo-devour.webp"
+        }
       ],
       "stats": {
         "health": 2,
@@ -212,10 +433,34 @@
         "Toxic"
       ],
       "abilities": [
-        "Stunning dash",
-        "Poison thorn",
-        "Blindness",
-        "Regenerate"
+        {
+          "kind": "ClawDash",
+          "name": "Stunning dash",
+          "icon": "assets/abilities/obstricrops-clawdash.webp",
+          "video": "assets/champions/clips/obstricrops-clawdash.mp4",
+          "poster": "assets/champions/clips/obstricrops-clawdash.webp"
+        },
+        {
+          "kind": "PoisonThorn",
+          "name": "Poison thorn",
+          "icon": "assets/abilities/obstricrops-poisonthorn.webp",
+          "video": "assets/champions/clips/obstricrops-poisonthorn.mp4",
+          "poster": "assets/champions/clips/obstricrops-poisonthorn.webp"
+        },
+        {
+          "kind": "Blindness",
+          "name": "Blindness",
+          "icon": "assets/abilities/obstricrops-blindness.webp",
+          "video": "assets/champions/clips/obstricrops-blindness.mp4",
+          "poster": "assets/champions/clips/obstricrops-blindness.webp"
+        },
+        {
+          "kind": "Regenerate",
+          "name": "Regenerate",
+          "icon": "assets/abilities/obstricrops-regenerate.webp",
+          "video": "assets/champions/clips/obstricrops-regenerate.mp4",
+          "poster": "assets/champions/clips/obstricrops-regenerate.webp"
+        }
       ],
       "stats": {
         "health": 3,
@@ -234,10 +479,34 @@
         "Dark"
       ],
       "abilities": [
-        "Dash",
-        "Super jump",
-        "Electric dagger",
-        "Berserk mode"
+        {
+          "kind": "Dash",
+          "name": "Dash",
+          "icon": "assets/abilities/ronan-dash.webp",
+          "video": "assets/champions/clips/ronan-dash.mp4",
+          "poster": "assets/champions/clips/ronan-dash.webp"
+        },
+        {
+          "kind": "HighJump",
+          "name": "Super jump",
+          "icon": "assets/abilities/ronan-highjump.webp",
+          "video": "assets/champions/clips/ronan-highjump.mp4",
+          "poster": "assets/champions/clips/ronan-highjump.webp"
+        },
+        {
+          "kind": "ElectricDagger",
+          "name": "Electric dagger",
+          "icon": "assets/abilities/ronan-electricdagger.webp",
+          "video": "assets/champions/clips/ronan-electricdagger.mp4",
+          "poster": "assets/champions/clips/ronan-electricdagger.webp"
+        },
+        {
+          "kind": "Berserk",
+          "name": "Berserk mode",
+          "icon": "assets/abilities/ronan-berserk.webp",
+          "video": "assets/champions/clips/ronan-berserk.mp4",
+          "poster": "assets/champions/clips/ronan-berserk.webp"
+        }
       ],
       "stats": {
         "health": 1,
@@ -256,10 +525,34 @@
         "Dark"
       ],
       "abilities": [
-        "Portal",
-        "Wheelchair turbo",
-        "Hypnosis",
-        "Field of spikes"
+        {
+          "kind": "Portal",
+          "name": "Portal",
+          "icon": "assets/abilities/madamfreak-portal.webp",
+          "video": "assets/champions/clips/madamfreak-portal.mp4",
+          "poster": "assets/champions/clips/madamfreak-portal.webp"
+        },
+        {
+          "kind": "Turbo",
+          "name": "Wheelchair turbo",
+          "icon": "assets/abilities/madamfreak-turbo.webp",
+          "video": "assets/champions/clips/madamfreak-turbo.mp4",
+          "poster": "assets/champions/clips/madamfreak-turbo.webp"
+        },
+        {
+          "kind": "Hypnosis",
+          "name": "Hypnosis",
+          "icon": "assets/abilities/madamfreak-hypnosis.webp",
+          "video": "assets/champions/clips/madamfreak-hypnosis.mp4",
+          "poster": "assets/champions/clips/madamfreak-hypnosis.webp"
+        },
+        {
+          "kind": "SpikeZone",
+          "name": "Field of spikes",
+          "icon": "assets/abilities/madamfreak-spikezone.webp",
+          "video": "assets/champions/clips/madamfreak-spikezone.mp4",
+          "poster": "assets/champions/clips/madamfreak-spikezone.webp"
+        }
       ],
       "stats": {
         "health": 1,
@@ -330,24 +623,82 @@
     {
       "name": "Rescue",
       "description": "Attackers lead the survivors to the extraction zone, defenders stop them. Rounds, no respawns, first to 4. Plays on Military Base and on community maps that have survivors and an extraction zone.",
-      "available": true
+      "film": {
+        "video": "assets/modes/rescue.mp4",
+        "poster": "assets/modes/rescue.webp",
+        "cues": [
+          0,
+          2.9,
+          6.9,
+          10.7
+        ]
+      },
+      "values": {
+        "round_time": 120,
+        "setup_time": 5,
+        "end_pause": 6,
+        "win_rounds": 4,
+        "swap_after": 3,
+        "save_points": 100,
+        "round_points": 200,
+        "kill_penalty": 150
+      }
     },
     {
       "name": "Team Deathmatch",
       "description": "First team to 20 eliminations wins.",
-      "available": true
-    },
-    {
-      "name": "Core Capture",
-      "description": "Coming Soon.",
-      "available": false
-    },
-    {
-      "name": "Elimination",
-      "description": "Coming Soon.",
-      "available": false
+      "film": {
+        "video": "assets/modes/teamdeathmatch.mp4",
+        "poster": "assets/modes/teamdeathmatch.webp",
+        "cues": [
+          0,
+          4.4,
+          8.8
+        ]
+      },
+      "values": {
+        "score_to_win": 20,
+        "respawn_time": 4,
+        "start_hold": 3
+      }
     }
   ],
+  "ranked": {
+    "values": {
+      "points_per_division": 100,
+      "win_points": 25,
+      "loss_points": 20,
+      "placement_matches": 5,
+      "protection_losses": 3
+    },
+    "frames": 23,
+    "tiers": [
+      {
+        "name": "Scrap",
+        "emblem": "assets/ranks/scrap.webp"
+      },
+      {
+        "name": "Steel",
+        "emblem": "assets/ranks/steel.webp"
+      },
+      {
+        "name": "Titanium",
+        "emblem": "assets/ranks/titanium.webp"
+      },
+      {
+        "name": "Mutant",
+        "emblem": "assets/ranks/mutant.webp"
+      },
+      {
+        "name": "Colossus",
+        "emblem": "assets/ranks/colossus.webp"
+      },
+      {
+        "name": "Top Global",
+        "emblem": "assets/ranks/top_global.webp"
+      }
+    ]
+  },
   "editor": {
     "loading": {
       "poster": "assets/maps/map_editor.webp",
