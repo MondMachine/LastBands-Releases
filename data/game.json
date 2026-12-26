@@ -700,10 +700,6 @@
     ]
   },
   "editor": {
-    "loading": {
-      "poster": "assets/maps/map_editor.webp",
-      "video": "assets/maps/map_editor.mp4"
-    },
     "screenshots": [
       "assets/editor/place.webp",
       "assets/editor/select.webp",

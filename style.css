@@ -97,8 +97,6 @@ button { font: inherit; color: inherit; }
 .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; margin-top: var(--gap); }
 .shots li:first-child { grid-column: 1 / -1; }
 .shots img { width: 100%; }
-.editor-loading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--gap); align-items: end; margin-top: var(--gap); }
-.editor-loading video { width: 100%; aspect-ratio: 16 / 9; }
 
 .mode { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; min-height: calc(100svh - var(--topbar)); }
 .mode + .mode { margin-top: var(--section); }
@@ -209,7 +207,7 @@ button { font: inherit; color: inherit; }
 @media (max-width: 760px) {
   :root { --portraits: 6; }
   .topbar .btn { display: none; }
-  .intro, .champion, .news, .editor-loading, .map-caption { grid-template-columns: minmax(0, 1fr); }
+  .intro, .champion, .news, .map-caption { grid-template-columns: minmax(0, 1fr); }
   .champion { gap: var(--gap); }
   .mode { min-height: 0; }
   .mode-media { min-height: 0; aspect-ratio: 16 / 9; }
@@ -222,7 +220,6 @@ button { font: inherit; color: inherit; }
   .maps li { height: auto; }
   .map-media { aspect-ratio: 16 / 9; }
   .map-caption { gap: 0.5rem; padding-bottom: 0; }
-  .editor-loading { gap: 0.75rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

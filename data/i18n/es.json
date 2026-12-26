@@ -21,7 +21,6 @@
       "range": "Alcance"
     },
     "community_lead": "El editor para mapas propios viene con el juego. Construye con bloques, objetos y destructibles, píntalos con las texturas del juego, elige el modo, el cielo y la música, prueba el mapa y publícalo para los demás.",
-    "editor_loading": "El editor también tiene su propia pantalla de carga.",
     "editor_shot_alt": "Captura del editor de mapas {name}",
     "studio_site": "Estudio {studio}",
     "requirements": "Necesita Windows 10 u 11 de 64 bits. El launcher mantiene el juego actualizado.",

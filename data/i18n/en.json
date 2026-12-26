@@ -21,7 +21,6 @@
       "range": "Range"
     },
     "community_lead": "The editor we use for custom maps comes with the game. Build with blocks, props and breakables, paint them with the game's textures, choose the mode, sky and music, then test the map and publish it for everyone else.",
-    "editor_loading": "The editor has its own loading screen too.",
     "editor_shot_alt": "Map editor screenshot {name}",
     "studio_site": "{studio} studio",
     "requirements": "Needs 64-bit Windows 10 or 11. The launcher keeps the game up to date.",

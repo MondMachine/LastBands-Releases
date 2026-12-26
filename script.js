@@ -145,7 +145,6 @@ const renderStatic = (site, game) => {
   setupLogo(document.getElementById("collab-link"), site.brand.collab_logo, site.brand.collab_url);
   attachVideo(document.getElementById("lineup"), site.sync.lineup.video, site.sync.lineup.poster);
   setupHeads(document.getElementById("ranks"), game.ranked.frames);
-  attachVideo(document.getElementById("editor-loading"), game.editor.loading.video, game.editor.loading.poster);
   document.getElementById("copyright").textContent = `© ${new Date().getFullYear()} ${site.studio}`;
   document.getElementById("hero-image").src = game.hero.image;
   if (!reducedMotion.matches) startHero(document.getElementById("hero-art"), game.hero, site.hero).catch(console.error);
